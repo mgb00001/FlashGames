@@ -1,0 +1,172 @@
+{
+  "schema": 1,
+  "updated": "2026-07-25",
+  "titles": [
+    {
+      "id": "sega-mega-drive-classic-collection-vol-3",
+      "name": "SEGA Mega Drive Classic Collection Volume 3",
+      "year": 2010,
+      "publisher": "SEGA",
+      "verified": false,
+      "match": {},
+      "drm": { "scheme": null, "version": null, "confirmed": false },
+      "wine": {
+        "windows_version": "win7",
+        "arch": "win32",
+        "winetricks": [],
+        "virtual_desktop": null,
+        "verdict": "untested"
+      },
+      "patches": [],
+      "notes": "A launcher around emulated Mega Drive titles, so the graphics demands are tiny and the Intel HD 4000 is far more than enough. Protection is not recorded yet: run the Disc Doctor and it will fill in what this pressing actually uses. If the launcher misbehaves, the individual game executables it installs can be started directly."
+    },
+    {
+      "id": "doctor-watson-treasure-island",
+      "name": "Doctor Watson: Treasure Island",
+      "year": 2011,
+      "publisher": "UIG Entertainment",
+      "verified": false,
+      "match": {},
+      "drm": { "scheme": null, "version": null, "confirmed": false },
+      "wine": {
+        "windows_version": "xp",
+        "arch": "win32",
+        "winetricks": [],
+        "virtual_desktop": "1024x768",
+        "verdict": "untested"
+      },
+      "patches": [],
+      "notes": "Budget hidden-object adventure. Titles from this publisher usually ship with no protection product beyond a disc check, which Wine handles once the drive is mapped into the prefix. Given a fixed 1024x768 presentation, a virtual desktop avoids a resolution change on Wayland."
+    },
+    {
+      "id": "the-sims-2",
+      "name": "The Sims 2",
+      "year": 2004,
+      "publisher": "Electronic Arts",
+      "verified": false,
+      "match": {},
+      "drm": { "scheme": "safedisc", "version": null, "confirmed": false },
+      "wine": {
+        "windows_version": "xp",
+        "arch": "win32",
+        "winetricks": ["d3dx9", "vcrun2005", "corefonts"],
+        "virtual_desktop": "1024x768",
+        "verdict": "untested"
+      },
+      "patches": [],
+      "notes": "Listed as the base game the expansion and stuff packs install into; it is not one of the discs on the test shelf. The Sims 2 family shipped with SafeDisc, which needs a Windows kernel driver Wine cannot provide, so the disc release usually needs an official EA patch. EA later distributed a DRM-free Ultimate Collection; if you have that, install it here and the add-on discs will attach to it."
+    },
+    {
+      "id": "the-sims-2-university",
+      "name": "The Sims 2: University",
+      "year": 2005,
+      "publisher": "Electronic Arts",
+      "verified": false,
+      "requires_base": "the-sims-2",
+      "match": {},
+      "drm": { "scheme": "safedisc", "version": null, "confirmed": false },
+      "wine": {
+        "windows_version": "xp",
+        "arch": "win32",
+        "winetricks": ["d3dx9", "vcrun2005", "corefonts"],
+        "virtual_desktop": "1024x768",
+        "verdict": "untested"
+      },
+      "patches": [],
+      "notes": "An expansion pack: it must be installed into the same Wine prefix as The Sims 2, after the base game. Installing it into its own prefix will fail because there is nothing for it to extend."
+    },
+    {
+      "id": "the-sims-2-fastlane-stuff",
+      "name": "The Sims 2: FastLane Stuff",
+      "year": 2007,
+      "publisher": "Electronic Arts",
+      "verified": false,
+      "requires_base": "the-sims-2",
+      "match": {},
+      "drm": { "scheme": "safedisc", "version": null, "confirmed": false },
+      "wine": {
+        "windows_version": "xp",
+        "arch": "win32",
+        "winetricks": ["d3dx9", "vcrun2005", "corefonts"],
+        "virtual_desktop": "1024x768",
+        "verdict": "untested"
+      },
+      "patches": [],
+      "notes": "A stuff pack for The Sims 2 (recorded as 'The Sims FastLane Stuff' on the test list). Installs into The Sims 2 prefix, after the base game. Stuff packs add content only, so if the base game runs, this will."
+    },
+    {
+      "id": "the-sims-3",
+      "name": "The Sims 3",
+      "year": 2009,
+      "publisher": "Electronic Arts",
+      "verified": false,
+      "match": {},
+      "drm": { "scheme": "securom", "version": null, "confirmed": false },
+      "wine": {
+        "windows_version": "xp",
+        "arch": "win32",
+        "winetricks": ["d3dx9", "vcrun2008", "corefonts"],
+        "virtual_desktop": null,
+        "verdict": "untested"
+      },
+      "patches": [],
+      "notes": "Listed as the base game the expansion and stuff packs install into; it is not one of the discs on the test shelf. Disc releases shipped with SecuROM. The EA launcher wants .NET and is the usual source of trouble under Wine: the game executable (TS3W.exe in Game/Bin) can be started directly, which skips it."
+    },
+    {
+      "id": "the-sims-3-supernatural",
+      "name": "The Sims 3: Supernatural",
+      "year": 2012,
+      "publisher": "Electronic Arts",
+      "verified": false,
+      "requires_base": "the-sims-3",
+      "match": {},
+      "drm": { "scheme": "securom", "version": null, "confirmed": false },
+      "wine": {
+        "windows_version": "xp",
+        "arch": "win32",
+        "winetricks": ["d3dx9", "vcrun2008", "corefonts"],
+        "virtual_desktop": null,
+        "verdict": "untested"
+      },
+      "patches": [],
+      "notes": "An expansion pack: install into The Sims 3 prefix, after the base game. Later Sims 3 packs check for the base game's registry entries rather than the disc, so once the base game is installed this one often needs no disc at all."
+    },
+    {
+      "id": "the-sims-3-town-life-stuff",
+      "name": "The Sims 3: Town Life Stuff",
+      "year": 2011,
+      "publisher": "Electronic Arts",
+      "verified": false,
+      "requires_base": "the-sims-3",
+      "match": {},
+      "drm": { "scheme": "securom", "version": null, "confirmed": false },
+      "wine": {
+        "windows_version": "xp",
+        "arch": "win32",
+        "winetricks": ["d3dx9", "vcrun2008", "corefonts"],
+        "virtual_desktop": null,
+        "verdict": "untested"
+      },
+      "patches": [],
+      "notes": "A stuff pack for The Sims 3. Installs into The Sims 3 prefix, after the base game."
+    },
+    {
+      "id": "jazz-jackrabbit-2",
+      "name": "Jazz Jackrabbit 2",
+      "year": 1998,
+      "publisher": "Epic MegaGames",
+      "verified": false,
+      "match": {},
+      "drm": { "scheme": null, "version": null, "confirmed": false },
+      "wine": {
+        "windows_version": "xp",
+        "arch": "win32",
+        "winetricks": [],
+        "virtual_desktop": "640x480",
+        "verdict": "untested"
+      },
+      "patches": [],
+      "notes": "A 1998 2D platformer, which makes it the most likely of the shelf to work first time: no protection product, low resolution, and no 3D at all. It runs at 640x480, so give it a virtual desktop rather than letting it change the screen mode -- that is the usual cause of a black screen on Wayland."
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.venv/
+venv/
+
+.mypy_cache/
+.ruff_cache/
+.pytest_cache/
+.coverage
+htmlcov/
+
+# build artefacts
+packaging/appimage/AppDir/
+packaging/appimage/*.AppImage
+packaging/usb-kit/build/
+*.deb
+SHA256SUMS
+
+# local scratch
+*.iso
+*.map
+*.log
+
+# machine-local Claude Code permissions; CLAUDE.md is shared, this is not
+.claude/settings.local.json

@@ -1,0 +1,14 @@
+{
+   "blockdevices": [
+      {"name":"sda", "type":"disk", "rm":false, "ro":false, "size":"238.5G",
+       "model":"SanDisk SSD PLUS", "label":null, "mountpoint":null,
+       "children": [
+          {"name":"sda1", "type":"part", "rm":false, "ro":false, "size":"512M",
+           "model":null, "label":null, "mountpoint":"/boot/efi"},
+          {"name":"sda2", "type":"part", "rm":false, "ro":false, "size":"238G",
+           "model":null, "label":null, "mountpoint":"/"}
+       ]},
+      {"name":"sr0", "type":"rom", "rm":true, "ro":false, "size":"697.7M",
+       "model":"DVD+-RW GU70N", "label":"GAMEDISC", "mountpoint":"/media/tester/GAMEDISC"}
+   ]
+}

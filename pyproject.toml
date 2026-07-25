@@ -1,0 +1,109 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "flashgames"
+version = "0.1.0"
+description = "Play your classic Windows PC-CDROM games on Linux, without needing to understand Wine."
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "FlashGames contributors" }]
+keywords = ["wine", "games", "cdrom", "ubuntu", "retro"]
+classifiers = [
+  "Environment :: X11 Applications :: GTK",
+  "Intended Audience :: End Users/Desktop",
+  "License :: OSI Approved :: MIT License",
+  "Operating System :: POSIX :: Linux",
+  "Programming Language :: Python :: 3.12",
+  "Topic :: Games/Entertainment",
+]
+dependencies = [
+  "jsonschema>=4.18",
+]
+
+[project.optional-dependencies]
+# The GTK4/libadwaita bindings are installed from the distro (python3-gi,
+# gir1.2-gtk-4.0, gir1.2-adw-1), not from PyPI. This extra exists so a
+# developer working outside apt can still resolve them.
+gui = ["PyGObject>=3.46"]
+# pefile is only needed for icon/resource extraction (plan 5.3). DRM detection
+# uses the self-contained reader in flashgames.disc.pe and needs no extras.
+art = ["pefile>=2023.2.7"]
+dev = [
+  "pytest>=8.0",
+  "pytest-asyncio>=0.23",
+  "ruff>=0.6",
+  "mypy>=1.11",
+  "types-jsonschema",
+]
+
+[project.scripts]
+flashgames = "flashgames.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/mgb00001/FlashGames"
+Plan = "https://github.com/mgb00001/FlashGames/blob/main/docs/IMPLEMENTATION_PLAN.md"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+flashgames = ["titledb/data/*.json", "data/*.toml", "ui/*.css"]
+
+[tool.ruff]
+line-length = 88
+target-version = "py312"
+src = ["src", "tests"]
+
+[tool.ruff.lint]
+select = [
+  "E", "F", "W",    # pycodestyle + pyflakes
+  "I",              # isort
+  "UP",             # pyupgrade
+  "B",              # bugbear
+  "SIM",            # simplify
+  "RUF",
+  "S",              # bandit
+  "PTH",            # prefer pathlib
+]
+ignore = [
+  "S101",   # assert is fine in tests and in internal invariants
+  "S603",   # subprocess call auditing: every call site is a fixed argv list
+  "S607",   # partial executable path: resolved through shutil.which
+  # The user-facing copy is proper English prose and uses en/em dashes and
+  # curly quotes deliberately. These rules exist to catch homoglyph smuggling in
+  # identifiers, which is not a risk in a display string.
+  "RUF001", "RUF002", "RUF003",
+]
+
+[tool.ruff.lint.isort]
+known-first-party = ["flashgames", "tests"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S108", "S311"]
+# Status.PASS is a check outcome, not a password.
+"src/flashgames/core/models.py" = ["S105"]
+
+[tool.mypy]
+python_version = "3.12"
+mypy_path = "src"
+files = ["src", "tests"]
+strict = true
+warn_unreachable = true
+# gi is a distro-provided C extension with incomplete stubs.
+[[tool.mypy.overrides]]
+module = ["gi.*"]
+ignore_missing_imports = true
+follow_imports = "skip"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+asyncio_mode = "auto"
+markers = [
+  "wine: needs a real Wine installation (skipped in CI)",
+  "linux: needs a Linux host (skipped elsewhere)",
+  "optical: needs a real optical drive and media (manual QA only)",
+]
+filterwarnings = ["error"]

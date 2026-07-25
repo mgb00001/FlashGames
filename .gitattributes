@@ -1,0 +1,11 @@
+# The build moves between Windows and Ubuntu. Normalise every text file to LF in the
+# repository and in the working tree: a CRLF Makefile or shell script fails on Linux
+# with an error that does not mention line endings.
+* text=auto eol=lf
+
+# Never touched by normalisation.
+*.png binary
+*.ico binary
+*.iso binary
+*.deb binary
+*.AppImage binary

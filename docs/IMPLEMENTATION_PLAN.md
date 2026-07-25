@@ -8,6 +8,72 @@
 
 ---
 
+## 0. Current state — read this before starting
+
+This section is the only part of the document that changes as the build progresses;
+everything below it is the original specification and remains authoritative.
+Operational notes for working in the repo are in [`../CLAUDE.md`](../CLAUDE.md), and
+deliberate departures from this plan are recorded in [`DECISIONS.md`](DECISIONS.md).
+
+**Everything below was built on a Windows machine with no Linux available.** The
+headless core is complete and its tests are green, but no code has yet run against a
+real disc, a real Wine prefix, an optical drive, `pkexec`, or udisks2. Every verdict
+the app currently produces is unvalidated.
+
+| Milestone | State | Notes |
+|---|---|---|
+| **M0** Skeleton | **done** | `pyproject.toml`, `Makefile`, MIT `LICENSE`, CI green, `flashgames --version` |
+| **M1** Health Check | **code done, unverified on hardware** | `flashgames doctor [--json]`, 11 checks, `probe/` complete |
+| **M2** Provisioning helper | **not started** | `provision/`, the polkit helper, offline USB-kit mode |
+| **M3** Disc Doctor | **detection done, unverified on real discs** | `disc/` complete: fingerprint, scan, PE reader, 8 DRM detectors, verdict |
+| **M4** Game Shelf | **not started** | `prefix/`, `library/`, the whole `ui/` layer |
+| **M5** Disc Vault | **not started** | `imaging/` |
+| **M6** Packaging | **not started** | `.deb`, AppImage, USB kit; `packaging/` is empty |
+| **M7** Polish | **not started** | `USER_GUIDE.md`, `TROUBLESHOOTING.md` |
+
+### What exists
+
+- `core/` — `models.py` (the `CheckResult` / `DiscScan` / `DiscReport` contracts every
+  other layer speaks), `paths.py`, `log.py` (rotating, username-redacting), `runner.py`
+  (sync + async subprocess, plus the `ProgressEvent` NDJSON protocol from §4.1, ready
+  for the helper to emit), `db.py` (the §5.5 schema with an append-only migration list).
+- `probe/` — all eleven checks and the `report.py` aggregator, behind a `Host` seam
+  (§5 of `DECISIONS.md`) so the layer is testable without Linux.
+- `disc/` — `fingerprint.py` (`fg1:` digest + ISO9660 PVD parsing), `scan.py`,
+  `pe.py` (self-contained PE reader, §1 of `DECISIONS.md`), `drm/` (SafeDisc, SecuROM,
+  StarForce, LaserLock, TAGES, CD-Cops, SafeCast, plain disc check), `verdict.py`
+  driven by `data/rules.toml`.
+- `titledb/` — JSON-Schema-validated loader, fingerprint → files → label → fuzzy-name
+  matcher, and a seed database of the test shelf.
+- `tests/` — 196 tests. `FixtureHost` replays recorded probe output; `write_pe()` builds
+  genuinely valid PE files so the detectors parse real headers; `tests/discs.py` builds
+  a fake disc tree per scheme. No real disc is needed, in CI or locally.
+- `.github/workflows/ci.yml` — ruff, `ruff format --check`, `mypy --strict`, pytest
+  under xvfb, wheel build.
+
+### The test shelf
+
+Seven real discs are available for validation, and the seed database covers all of
+them plus the two Sims base games they depend on:
+
+| Disc | Expected protection | Note |
+|---|---|---|
+| Jazz Jackrabbit 2 (1998) | none | Best first target: 2D, 640x480, no protection product |
+| SEGA Mega Drive Classic Collection Vol. 3 (2010) | unknown | Emulator wrapper, trivial graphics demands |
+| Doctor Watson: Treasure Island (2011) | unknown, likely none | Budget title, fixed 1024x768 |
+| The Sims 2: University (2005) | SafeDisc | Add-on → installs into `the-sims-2` prefix |
+| The Sims 2: FastLane Stuff (2007) | SafeDisc | Add-on → installs into `the-sims-2` prefix |
+| The Sims 3: Supernatural (2012) | SecuROM | Add-on → installs into `the-sims-3` prefix |
+| The Sims 3: Town Life Stuff (2011) | SecuROM | Add-on → installs into `the-sims-3` prefix |
+
+Five of the seven are add-ons, which required extending §5.6 with `requires_base` and
+`prefix_group` — see §4 of `DECISIONS.md`. Every seed entry is `"verified": false` with
+an empty `patches` array and no volume labels, because a patch checksum cannot be
+guessed and a wrong volume label would mis-identify somebody else's disc. Filling those
+in from the real discs is the first task on Ubuntu.
+
+---
+
 ## 0. Design principles
 
 1. **The user never sees a terminal.** Every command the app runs is wrapped in a
@@ -779,9 +845,40 @@ thin.
 
 ## 13. Immediate next steps for the builder
 
-1. Scaffold the repo per §2; get CI green with ruff + mypy + a trivial test.
-2. Implement `probe/` and `flashgames doctor --json` (M1) — it is self-contained,
-   needs no privileges, and validates the whole `CheckResult` contract.
-3. Build `tests/fixtures/discs/` for SafeDisc and SecuROM from published artefact
-   lists, then implement `disc/drm/` against them.
-4. Only then start the GTK layer, beginning with the Health Check page.
+Steps 1–3 of the original list are done (§0). The remaining sequence, now that a real
+Ubuntu machine and the seven discs are available:
+
+1. **Validate M1 on the reference hardware.** `make doctor` on the E6430. Confirm the
+   drive's real write capability is read from `/proc/sys/dev/cdrom/info`, that
+   `glxinfo -B` gives the expected OpenGL 3.3/4.2 on the HD 4000, and that no check
+   crashes or reports something untrue. This closes M1's definition of done.
+2. **Capture the seven discs into the title database.** For each:
+   `flashgames scan /media/$USER/<LABEL> --device /dev/sr0 --json`. Copy the resulting
+   `fingerprint` and `volume_label` into that title's `match` block in
+   `titledb/data/titles.json`, correct `drm` to what was actually detected, set
+   `drm.confirmed: true`, and flip `verified: true`. Pure data, no code, and it turns
+   the seed database from an educated guess into ground truth. Add each disc's real
+   layout as a test fixture while you are there.
+   Also worth building as you go: a `flashgames scan --learn` flag that writes the
+   match keys into the user overlay at `~/.cache/flashgames/titles.json` automatically,
+   so this stops being a copy-paste job.
+3. **M2 — the polkit helper.** `provision/plan.py` computing an ordered `ProvisionPlan`
+   from a `SystemReport`, and `provision/helper.py` validating it against a whitelist
+   and streaming `ProgressEvent` lines back. The event protocol and its parser already
+   exist in `core/runner.py` and are tested; the helper just has to emit them. Build the
+   `--dry-run` path first (§10) so the command sequence is assertable without touching
+   the system.
+4. **M4 — one game actually launching.** Recommended spike: *Jazz Jackrabbit 2* only.
+   It has no protection product, so it exercises `prefix/manager.py`,
+   `prefix/winecfg.py` and — the part most guides get wrong — the `d::` dosdevices
+   symlink from §5.1, without DRM muddying the result. A working game validates the
+   whole path end to end and is the first genuinely motivating milestone.
+5. **Then the GTK layer**, beginning with the Health Check page, since `probe/` already
+   produces exactly what it needs to render.
+6. **M5, M6, M7** as specified. Decide the AppImage-versus-`.deb`-on-USB question early
+   and timebox it to two days (§12).
+
+Expect step 2 to change some verdicts. The DRM detectors have never seen a real disc,
+and the confidence weights in `disc/drm/base.py` are a first cut — if a real SafeDisc
+disc scores lower than expected, or a clean disc trips a detector, retune the weights
+and add that disc as a regression fixture.

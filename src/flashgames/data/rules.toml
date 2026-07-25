@@ -1,0 +1,40 @@
+# Verdict rules for the Disc Doctor.
+#
+# These are data on purpose: as Wine improves, a scheme can move from "red" to
+# "amber" here without touching a line of code. A copy of this file dropped at
+# ~/.config/flashgames/rules.toml overrides the bundled one.
+
+[confidence]
+# At or above this confidence, a detected scheme is treated as really present.
+protection = 0.5
+# Below this, a finding is mentioned in the report but does not drive the verdict.
+mention = 0.25
+
+[thresholds]
+# Unreadable sample sectors that indicate deliberate physical protection, out of
+# the 200 samples the deep probe takes.
+unreadable_sectors = 3
+
+[schemes]
+# Worst-case playability per scheme when no official patch is known.
+# One of: green, amber, red.
+safedisc = "red"
+securom = "red"
+starforce = "red"
+tages = "red"
+laserlock = "red"
+safecast = "amber"
+cdcops = "amber"
+disc_check = "green"
+
+[patched]
+# Playability once an official publisher patch is available for the title.
+# Kernel-driver schemes stay red only if the patch does not remove the check;
+# a patch listed in the title database is assumed to remove it, which is why it
+# is in the database at all.
+default = "amber"
+
+[wine]
+# A title with one of these WineHQ AppDB ratings is treated as known-good and
+# overrides the scheme mapping above.
+known_good_verdicts = ["platinum", "gold"]

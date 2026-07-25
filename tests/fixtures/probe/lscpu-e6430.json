@@ -1,0 +1,30 @@
+{
+   "lscpu": [
+      {"field": "Architecture:", "data": "x86_64"},
+      {"field": "CPU op-mode(s):", "data": "32-bit, 64-bit"},
+      {"field": "Address sizes:", "data": "36 bits physical, 48 bits virtual"},
+      {"field": "Byte Order:", "data": "Little Endian"},
+      {"field": "CPU(s):", "data": "4"},
+      {"field": "On-line CPU(s) list:", "data": "0-3"},
+      {"field": "Vendor ID:", "data": "GenuineIntel",
+       "children": [
+          {"field": "Model name:", "data": "Intel(R) Core(TM) i5-3320M CPU @ 2.60GHz",
+           "children": [
+              {"field": "CPU family:", "data": "6"},
+              {"field": "Model:", "data": "58"},
+              {"field": "Thread(s) per core:", "data": "2"},
+              {"field": "Core(s) per socket:", "data": "2"},
+              {"field": "Socket(s):", "data": "1"},
+              {"field": "Stepping:", "data": "9"},
+              {"field": "CPU(s) scaling MHz:", "data": "62%"},
+              {"field": "CPU max MHz:", "data": "3300.0000"},
+              {"field": "CPU min MHz:", "data": "1200.0000"},
+              {"field": "Flags:", "data": "fpu vme de pse tsc msr pae mce cx8 apic sep mtrr pge mca cmov pat pse36 clflush dts acpi mmx fxsr sse sse2 ss ht tm pbe syscall nx pdpe1gb rdtscp lm constant_tsc arch_perfmon pebs bts nopl xtopology nonstop_tsc cpuid aperfmperf pni pclmulqdq dtes64 monitor ds_cpl vmx smx est tm2 ssse3 cx16 xtpr pdcm pcid sse4_1 sse4_2 x2apic popcnt tsc_deadline_timer aes xsave avx f16c rdrand lahf_lm cpuid_fault epb pti ssbd ibrs ibpb stibp tpr_shadow flexpriority ept vpid fsgsbase smep erms xsaveopt dtherm ida arat pln pts vnmi md_clear flush_l1d"}
+           ]}
+       ]},
+      {"field": "Virtualization features:", "data": null,
+       "children": [
+          {"field": "Virtualization:", "data": "VT-x"}
+       ]}
+   ]
+}
