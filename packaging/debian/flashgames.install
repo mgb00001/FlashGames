@@ -1,0 +1,2 @@
+data/org.flashgames.App.desktop        usr/share/applications
+data/org.flashgames.helper.policy      usr/share/polkit-1/actions

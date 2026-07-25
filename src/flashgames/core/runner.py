@@ -9,6 +9,7 @@ and truncated output.
 from __future__ import annotations
 
 import asyncio
+import contextlib
 import json
 import shutil
 import subprocess
@@ -164,12 +165,17 @@ async def arun(
     timeout: float | None = None,
     env: Mapping[str, str] | None = None,
     cwd: str | None = None,
+    stdin_text: str | None = None,
 ) -> CommandResult:
     """Run ``argv`` without blocking the UI, streaming output line by line.
 
     ``on_stdout`` / ``on_stderr`` are called for every complete line as it
     arrives; both may be sync or async. Output is also accumulated into the
     result. On timeout the child is terminated, then killed after 5 s.
+
+    ``stdin_text`` is written to the child and its stdin then closed. The
+    provisioning helper takes its plan this way so the plan never appears in an
+    argv, where any process on the machine could read it out of ``/proc``.
     """
     args = [str(a) for a in argv]
     started = time.monotonic()
@@ -180,6 +186,7 @@ async def arun(
     try:
         process = await asyncio.create_subprocess_exec(
             *args,
+            stdin=asyncio.subprocess.PIPE if stdin_text is not None else None,
             stdout=asyncio.subprocess.PIPE,
             stderr=asyncio.subprocess.PIPE,
             env=dict(env) if env is not None else None,
@@ -189,6 +196,14 @@ async def arun(
         return CommandResult(
             argv=tuple(args), returncode=126, stderr=str(exc), not_found=True
         )
+
+    if stdin_text is not None and process.stdin is not None:
+        # Plans are a few kilobytes, comfortably inside the pipe buffer, so this
+        # cannot deadlock against a child that reads its input before writing.
+        process.stdin.write(stdin_text.encode())
+        with contextlib.suppress(BrokenPipeError, ConnectionResetError):
+            await process.stdin.drain()
+        process.stdin.close()
 
     out_lines: list[str] = []
     err_lines: list[str] = []

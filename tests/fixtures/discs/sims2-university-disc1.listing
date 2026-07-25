@@ -1,0 +1,1920 @@
+# Real file listing of The Sims 2: University, disc 1 of 2 (2005, SafeDisc).
+# Captured on the reference E6430 from /dev/sr0, volume label Sims2EP1_1.
+# Format: <relative path>|<size in bytes>, in the order the scanner walked it.
+# 1916 files, 598345821 bytes, fingerprint fg1:2f20d369bc5e973ef9f91a9a6bb7b27ff255c22348e2388e459ffa22ac0d4503
+00000001.TMP|2048
+00000002.TMP|317440
+AutoRun.exe|700416
+AutoRunGUI.dll|618496
+Sims2EP1.ico|25214
+Sims2EP1_uninst.exe|278528
+autorun.inf|152
+common_filelist.txt|406
+compressed.zip|543125018
+eauninstall.exe|356352
+eauninstall.ico|10134
+TSData/Control/control0.dat|128
+TSBin/Sims2EP1.exe|15757472
+TSBin/TS2UPD.exe|18776800
+TSBin/ijl15.dll|352256
+Support/EReg.bin|818248
+Support/EReg.exe|618496
+Support/EasyInfo.exe|557056
+Support/EasyReqs.xml|916
+Support/Localization.ini|1960
+Support/OpenSSL_License.txt|6406
+Support/OpenSSL_License_FR.TXT|7124
+Support/The Sims 2 University_code.exe|319488
+Support/The Sims 2 University_uninst.exe|73728
+Support/config.xml|830
+Support/ereg-dict-cs.xml|7898
+Support/ereg-dict-da.xml|7680
+Support/ereg-dict-de.xml|8039
+Support/ereg-dict-en_UK.xml|7565
+Support/ereg-dict-en_US.xml|7617
+Support/ereg-dict-es.xml|7559
+Support/ereg-dict-fi.xml|7546
+Support/ereg-dict-fr_FR.xml|7877
+Support/ereg-dict-hu.xml|7781
+Support/ereg-dict-it.xml|7963
+Support/ereg-dict-ja.xml|8387
+Support/ereg-dict-ko.xml|8074
+Support/ereg-dict-nl.xml|7893
+Support/ereg-dict-no.xml|7592
+Support/ereg-dict-pl.xml|7832
+Support/ereg-dict-pt_BR.xml|7801
+Support/ereg-dict-pt_PT.xml|7722
+Support/ereg-dict-sv.xml|7716
+Support/ereg-dict-th.xml|12276
+Support/ereg-dict-zh_CN.xml|7043
+Support/ereg-dict-zh_TW.xml|7414
+Support/go_ez.exe|557056
+Support/es/leeme.txt|51328
+Support/en-us/readme.txt|42758
+Support/European Help Files/EA_Help_Select.htm|6299
+Support/European Help Files/Thumbs.db|3584
+Support/European Help Files/badge.gif|1001
+Support/European Help Files/pt-br/CD_DVD_Troubleshooting.htm|8005
+Support/European Help Files/pt-br/Cleaning_your_CD_DVD.htm|4372
+Support/European Help Files/pt-br/EA_Help_Bra-Pt.htm|4631
+Support/European Help Files/pt-br/EA_Help_Bra-Pt.log|4256
+Support/European Help Files/pt-br/EA_Help_Bra-Pt_csh.htm|2378
+Support/European Help Files/pt-br/EA_Help_Bra-Pt_rhc.htm|2380
+Support/European Help Files/pt-br/EA_Logo_White.GIF|5131
+Support/European Help Files/pt-br/Emptying_Temporary_Files.htm|5377
+Support/European Help Files/pt-br/Ending_background_tasks.htm|8349
+Support/European Help Files/pt-br/Gameplay_Issues.htm|7048
+Support/European Help Files/pt-br/Graphic_corruption.htm|7650
+Support/European Help Files/pt-br/Hard_Drive_space.htm|6071
+Support/European Help Files/pt-br/Installing_the_game.htm|7182
+Support/European Help Files/pt-br/Manually_starting_the_game.htm|6904
+Support/European Help Files/pt-br/Minimum_requirements.htm|10310
+Support/European Help Files/pt-br/Monitor.htm|4939
+Support/European Help Files/pt-br/RoboHHRE.lng|3929
+Support/European Help Files/pt-br/Sound_card.htm|5528
+Support/European Help Files/pt-br/Starting_the_game.htm|7824
+Support/European Help Files/pt-br/Starting_the_installation_manually.htm|5549
+Support/European Help Files/pt-br/Thumbs.db|12800
+Support/European Help Files/pt-br/Updating_your_sound_driver.htm|6109
+Support/European Help Files/pt-br/Updating_your_video_driver.htm|6153
+Support/European Help Files/pt-br/Video_Card.htm|5404
+Support/European Help Files/pt-br/Welcome.htm|12256
+Support/European Help Files/pt-br/autorun.htm|10139
+Support/European Help Files/pt-br/badge.gif|1001
+Support/European Help Files/pt-br/blue_screen_.htm|6073
+Support/European Help Files/pt-br/blueback.gif|142
+Support/European Help Files/pt-br/book_closed.gif|153
+Support/European Help Files/pt-br/bookopen.gif|168
+Support/European Help Files/pt-br/cd_dvd_issues.htm|7621
+Support/European Help Files/pt-br/cd_dvd_issues2.htm|6457
+Support/European Help Files/pt-br/check.jpg|2278
+Support/European Help Files/pt-br/close.gif|1114
+Support/European Help Files/pt-br/content_h.gif|1152
+Support/European Help Files/pt-br/content_n.gif|951
+Support/European Help Files/pt-br/crash_issues2.htm|12944
+Support/European Help Files/pt-br/crash_issues3.htm|11457
+Support/European Help Files/pt-br/crashes.htm|14433
+Support/European Help Files/pt-br/cshdat_robohelp.htm|6022
+Support/European Help Files/pt-br/cshdat_webhelp.htm|5828
+Support/European Help Files/pt-br/default.css|2756
+Support/European Help Files/pt-br/default_ns.css|2974
+Support/European Help Files/pt-br/directional.gif|1105
+Support/European Help Files/pt-br/directx.htm|5329
+Support/European Help Files/pt-br/display_settings.htm|5169
+Support/European Help Files/pt-br/eHelp.xml|371
+Support/European Help Files/pt-br/ehlpdhtm.js|125424
+Support/European Help Files/pt-br/error_message.htm|7898
+Support/European Help Files/pt-br/gameplay.jpg|2717
+Support/European Help Files/pt-br/glossary_h.gif|1116
+Support/European Help Files/pt-br/glossary_n.gif|905
+Support/European Help Files/pt-br/go.gif|1145
+Support/European Help Files/pt-br/go.jpg|2533
+Support/European Help Files/pt-br/index_h.gif|1129
+Support/European Help Files/pt-br/index_n.gif|707
+Support/European Help Files/pt-br/install.jpg|3239
+Support/European Help Files/pt-br/leftarrow.gif|1060
+Support/European Help Files/pt-br/my_game_fails_to_start.htm|9718
+Support/European Help Files/pt-br/page.gif|624
+Support/European Help Files/pt-br/r01.gif|658
+Support/European Help Files/pt-br/r02.gif|658
+Support/European Help Files/pt-br/rightarrow.gif|1060
+Support/European Help Files/pt-br/search_h.gif|1171
+Support/European Help Files/pt-br/search_n.gif|960
+Support/European Help Files/pt-br/searchweb_h.gif|1668
+Support/European Help Files/pt-br/searchweb_n.gif|1463
+Support/European Help Files/pt-br/startomg.jpg|2989
+Support/European Help Files/pt-br/urls.gif|1097
+Support/European Help Files/pt-br/webhelp.cab|89619
+Support/European Help Files/pt-br/webhelp.jar|134517
+Support/European Help Files/pt-br/whcsh_home.htm|12251
+Support/European Help Files/pt-br/whcshdata.htm|2092
+Support/European Help Files/pt-br/whestart.ico|10134
+Support/European Help Files/pt-br/whfbody.htm|1207
+Support/European Help Files/pt-br/whfdhtml.htm|1009
+Support/European Help Files/pt-br/whfform.htm|3221
+Support/European Help Files/pt-br/whfhost.js|19029
+Support/European Help Files/pt-br/whform.js|5200
+Support/European Help Files/pt-br/whframes.js|2024
+Support/European Help Files/pt-br/whgbody.htm|1155
+Support/European Help Files/pt-br/whgdef.htm|2536
+Support/European Help Files/pt-br/whgdhtml.htm|3650
+Support/European Help Files/pt-br/whghost.js|5651
+Support/European Help Files/pt-br/whhost.js|24708
+Support/European Help Files/pt-br/whibody.htm|8729
+Support/European Help Files/pt-br/whidhtml.htm|999
+Support/European Help Files/pt-br/whiform.htm|2273
+Support/European Help Files/pt-br/whihost.js|10860
+Support/European Help Files/pt-br/whlang.js|12075
+Support/European Help Files/pt-br/whmozemu.js|2019
+Support/European Help Files/pt-br/whmsg.js|1782
+Support/European Help Files/pt-br/whnjs.htm|1177
+Support/European Help Files/pt-br/whphost.js|12652
+Support/European Help Files/pt-br/whproj.htm|578
+Support/European Help Files/pt-br/whproj.js|1489
+Support/European Help Files/pt-br/whproj.xml|155
+Support/European Help Files/pt-br/whproxy.js|1474
+Support/European Help Files/pt-br/whres.xml|12511
+Support/European Help Files/pt-br/whrstart.ico|10134
+Support/European Help Files/pt-br/whskin_banner.htm|2191
+Support/European Help Files/pt-br/whskin_blank.htm|211
+Support/European Help Files/pt-br/whskin_frmset01.htm|4561
+Support/European Help Files/pt-br/whskin_frmset010.htm|1744
+Support/European Help Files/pt-br/whskin_homepage.htm|4631
+Support/European Help Files/pt-br/whskin_info.htm|741
+Support/European Help Files/pt-br/whskin_mbars.htm|1956
+Support/European Help Files/pt-br/whskin_papplet.htm|8702
+Support/European Help Files/pt-br/whskin_pdhtml.htm|1684
+Support/European Help Files/pt-br/whskin_pickup.htm|6184
+Support/European Help Files/pt-br/whskin_plist.htm|5687
+Support/European Help Files/pt-br/whskin_tbars.htm|3841
+Support/European Help Files/pt-br/whskin_tw.htm|1216
+Support/European Help Files/pt-br/whst_topics.xml|2814
+Support/European Help Files/pt-br/whstart.ico|10134
+Support/European Help Files/pt-br/whstart.js|9552
+Support/European Help Files/pt-br/whstub.js|3292
+Support/European Help Files/pt-br/wht_abge.jpg|6210
+Support/European Help Files/pt-br/wht_abgi.jpg|4967
+Support/European Help Files/pt-br/wht_abgw.jpg|5659
+Support/European Help Files/pt-br/wht_abte.jpg|9810
+Support/European Help Files/pt-br/wht_abti.jpg|3863
+Support/European Help Files/pt-br/wht_abtw.jpg|3973
+Support/European Help Files/pt-br/wht_logo1.gif|1405
+Support/European Help Files/pt-br/wht_logo2.gif|1393
+Support/European Help Files/pt-br/wht_spac.gif|43
+Support/European Help Files/pt-br/whtbar.js|46572
+Support/European Help Files/pt-br/whtdhtml.htm|1378
+Support/European Help Files/pt-br/whthost.js|30568
+Support/European Help Files/pt-br/whtopic.js|15604
+Support/European Help Files/pt-br/whutils.js|10930
+Support/European Help Files/pt-br/whver.js|2282
+Support/European Help Files/pt-br/whxdata/whftdata0.xml|1902
+Support/European Help Files/pt-br/whxdata/whfts.xml|180
+Support/European Help Files/pt-br/whxdata/whfwdata0.xml|22921
+Support/European Help Files/pt-br/whxdata/whglo.xml|73
+Support/European Help Files/pt-br/whxdata/whidata0.xml|87463
+Support/European Help Files/pt-br/whxdata/whidx.xml|182
+Support/European Help Files/pt-br/whxdata/whtdata0.xml|2209
+Support/European Help Files/pt-br/whxdata/whtoc.xml|85
+Support/European Help Files/pt-br/whdata/whftdata.js|458
+Support/European Help Files/pt-br/whdata/whftdata0.htm|1796
+Support/European Help Files/pt-br/whdata/whfts.htm|361
+Support/European Help Files/pt-br/whdata/whfts.js|911
+Support/European Help Files/pt-br/whdata/whfwdata.js|667
+Support/European Help Files/pt-br/whdata/whfwdata0.htm|14872
+Support/European Help Files/pt-br/whdata/whgdata.js|411
+Support/European Help Files/pt-br/whdata/whglo.htm|296
+Support/European Help Files/pt-br/whdata/whglo.js|689
+Support/European Help Files/pt-br/whdata/whidata.js|1751
+Support/European Help Files/pt-br/whdata/whidata0.htm|60967
+Support/European Help Files/pt-br/whdata/whidx.htm|380
+Support/European Help Files/pt-br/whdata/whidx.js|689
+Support/European Help Files/pt-br/whdata/whtdata.js|1304
+Support/European Help Files/pt-br/whdata/whtdata0.htm|2180
+Support/European Help Files/pt-br/whdata/whtoc.htm|324
+Support/European Help Files/pt-br/whdata/whtoc.js|586
+Support/European Help Files/pt/CD_DVD_Troubleshooting.htm|8105
+Support/European Help Files/pt/Cleaning_your_CD_DVD.htm|4330
+Support/European Help Files/pt/EA_Help_Pt.htm|4627
+Support/European Help Files/pt/EA_Help_Pt.log|4274
+Support/European Help Files/pt/EA_Help_Pt_csh.htm|2374
+Support/European Help Files/pt/EA_Help_Pt_rhc.htm|2376
+Support/European Help Files/pt/EA_Logo_White.GIF|5131
+Support/European Help Files/pt/Emptying_Temporary_Files.htm|5373
+Support/European Help Files/pt/Ending_background_tasks.htm|9322
+Support/European Help Files/pt/Gameplay_Issues.htm|7079
+Support/European Help Files/pt/Graphic_corruption.htm|7684
+Support/European Help Files/pt/Hard_Drive_space.htm|6479
+Support/European Help Files/pt/Installing_the_game.htm|7174
+Support/European Help Files/pt/Manually_starting_the_game.htm|7889
+Support/European Help Files/pt/Minimum_requirements.htm|10320
+Support/European Help Files/pt/Monitor.htm|4887
+Support/European Help Files/pt/RoboHHRE.lng|4096
+Support/European Help Files/pt/Sound_card.htm|5739
+Support/European Help Files/pt/Starting_the_game.htm|7832
+Support/European Help Files/pt/Starting_the_installation_manually.htm|5732
+Support/European Help Files/pt/Thumbs.db|12800
+Support/European Help Files/pt/Updating_your_sound_driver.htm|6417
+Support/European Help Files/pt/Updating_your_video_driver.htm|6414
+Support/European Help Files/pt/Video_Card.htm|5609
+Support/European Help Files/pt/Warranty.htm|7763
+Support/European Help Files/pt/Welcome.htm|12102
+Support/European Help Files/pt/autorun.htm|10111
+Support/European Help Files/pt/badge.gif|1001
+Support/European Help Files/pt/blue_screen_.htm|6076
+Support/European Help Files/pt/blueback.gif|142
+Support/European Help Files/pt/book_closed.gif|153
+Support/European Help Files/pt/bookopen.gif|168
+Support/European Help Files/pt/cd_dvd_issues.htm|7616
+Support/European Help Files/pt/cd_dvd_issues2.htm|6458
+Support/European Help Files/pt/check.jpg|2278
+Support/European Help Files/pt/close.gif|1114
+Support/European Help Files/pt/content_h.gif|1152
+Support/European Help Files/pt/content_n.gif|951
+Support/European Help Files/pt/crash_issues2.htm|12916
+Support/European Help Files/pt/crash_issues3.htm|11501
+Support/European Help Files/pt/crashes.htm|15104
+Support/European Help Files/pt/cshdat_robohelp.htm|6018
+Support/European Help Files/pt/cshdat_webhelp.htm|5824
+Support/European Help Files/pt/default.css|2756
+Support/European Help Files/pt/default_ns.css|2974
+Support/European Help Files/pt/directional.gif|1105
+Support/European Help Files/pt/directx.htm|5544
+Support/European Help Files/pt/display_settings.htm|5261
+Support/European Help Files/pt/eHelp.xml|371
+Support/European Help Files/pt/ehlpdhtm.js|125424
+Support/European Help Files/pt/error_message.htm|7855
+Support/European Help Files/pt/gameplay.jpg|2717
+Support/European Help Files/pt/glossary_h.gif|1116
+Support/European Help Files/pt/glossary_n.gif|905
+Support/European Help Files/pt/go.gif|1145
+Support/European Help Files/pt/go.jpg|2533
+Support/European Help Files/pt/index_h.gif|1129
+Support/European Help Files/pt/index_n.gif|707
+Support/European Help Files/pt/install.jpg|3239
+Support/European Help Files/pt/leftarrow.gif|1060
+Support/European Help Files/pt/my_game_fails_to_start.htm|9667
+Support/European Help Files/pt/page.gif|624
+Support/European Help Files/pt/r01.gif|658
+Support/European Help Files/pt/r02.gif|658
+Support/European Help Files/pt/rightarrow.gif|1060
+Support/European Help Files/pt/search_h.gif|1171
+Support/European Help Files/pt/search_n.gif|960
+Support/European Help Files/pt/searchweb_h.gif|1668
+Support/European Help Files/pt/searchweb_n.gif|1463
+Support/European Help Files/pt/startomg.jpg|2989
+Support/European Help Files/pt/urls.gif|1097
+Support/European Help Files/pt/webhelp.cab|89619
+Support/European Help Files/pt/webhelp.jar|134517
+Support/European Help Files/pt/whcsh_home.htm|12247
+Support/European Help Files/pt/whcshdata.htm|2088
+Support/European Help Files/pt/whestart.ico|10134
+Support/European Help Files/pt/whfbody.htm|1207
+Support/European Help Files/pt/whfdhtml.htm|1009
+Support/European Help Files/pt/whfform.htm|3225
+Support/European Help Files/pt/whfhost.js|19042
+Support/European Help Files/pt/whform.js|5200
+Support/European Help Files/pt/whframes.js|2024
+Support/European Help Files/pt/whgbody.htm|1155
+Support/European Help Files/pt/whgdef.htm|2536
+Support/European Help Files/pt/whgdhtml.htm|3650
+Support/European Help Files/pt/whghost.js|5651
+Support/European Help Files/pt/whhost.js|24711
+Support/European Help Files/pt/whibody.htm|8729
+Support/European Help Files/pt/whidhtml.htm|999
+Support/European Help Files/pt/whiform.htm|2269
+Support/European Help Files/pt/whihost.js|10860
+Support/European Help Files/pt/whlang.js|11143
+Support/European Help Files/pt/whmozemu.js|2019
+Support/European Help Files/pt/whmsg.js|1782
+Support/European Help Files/pt/whnjs.htm|1176
+Support/European Help Files/pt/whphost.js|12676
+Support/European Help Files/pt/whproj.htm|578
+Support/European Help Files/pt/whproj.js|1491
+Support/European Help Files/pt/whproj.xml|155
+Support/European Help Files/pt/whproxy.js|1474
+Support/European Help Files/pt/whres.xml|11687
+Support/European Help Files/pt/whrstart.ico|10134
+Support/European Help Files/pt/whskin_banner.htm|2191
+Support/European Help Files/pt/whskin_blank.htm|211
+Support/European Help Files/pt/whskin_frmset01.htm|4561
+Support/European Help Files/pt/whskin_frmset010.htm|1744
+Support/European Help Files/pt/whskin_homepage.htm|4627
+Support/European Help Files/pt/whskin_info.htm|737
+Support/European Help Files/pt/whskin_mbars.htm|1956
+Support/European Help Files/pt/whskin_papplet.htm|8700
+Support/European Help Files/pt/whskin_pdhtml.htm|1684
+Support/European Help Files/pt/whskin_pickup.htm|6190
+Support/European Help Files/pt/whskin_plist.htm|5687
+Support/European Help Files/pt/whskin_tbars.htm|3853
+Support/European Help Files/pt/whskin_tw.htm|1216
+Support/European Help Files/pt/whst_topics.xml|2814
+Support/European Help Files/pt/whstart.ico|10134
+Support/European Help Files/pt/whstart.js|9552
+Support/European Help Files/pt/whstub.js|3292
+Support/European Help Files/pt/wht_abge.jpg|6210
+Support/European Help Files/pt/wht_abgi.jpg|4967
+Support/European Help Files/pt/wht_abgw.jpg|5659
+Support/European Help Files/pt/wht_abte.jpg|9810
+Support/European Help Files/pt/wht_abti.jpg|3863
+Support/European Help Files/pt/wht_abtw.jpg|3973
+Support/European Help Files/pt/wht_logo1.gif|1405
+Support/European Help Files/pt/wht_logo2.gif|1393
+Support/European Help Files/pt/wht_spac.gif|43
+Support/European Help Files/pt/whtbar.js|46593
+Support/European Help Files/pt/whtdhtml.htm|1378
+Support/European Help Files/pt/whthost.js|30568
+Support/European Help Files/pt/whtopic.js|15612
+Support/European Help Files/pt/whutils.js|10930
+Support/European Help Files/pt/whver.js|2282
+Support/European Help Files/pt/whxdata/whftdata0.xml|1948
+Support/European Help Files/pt/whxdata/whfts.xml|181
+Support/European Help Files/pt/whxdata/whfwdata0.xml|25194
+Support/European Help Files/pt/whxdata/whglo.xml|73
+Support/European Help Files/pt/whxdata/whidata0.xml|88838
+Support/European Help Files/pt/whxdata/whidx.xml|139
+Support/European Help Files/pt/whxdata/whtdata0.xml|2261
+Support/European Help Files/pt/whxdata/whtoc.xml|85
+Support/European Help Files/pt/whdata/whftdata.js|458
+Support/European Help Files/pt/whdata/whftdata0.htm|1829
+Support/European Help Files/pt/whdata/whfts.htm|362
+Support/European Help Files/pt/whdata/whfts.js|911
+Support/European Help Files/pt/whdata/whfwdata.js|667
+Support/European Help Files/pt/whdata/whfwdata0.htm|16456
+Support/European Help Files/pt/whdata/whgdata.js|411
+Support/European Help Files/pt/whdata/whglo.htm|296
+Support/European Help Files/pt/whdata/whglo.js|689
+Support/European Help Files/pt/whdata/whidata.js|1751
+Support/European Help Files/pt/whdata/whidata0.htm|61888
+Support/European Help Files/pt/whdata/whidx.htm|337
+Support/European Help Files/pt/whdata/whidx.js|689
+Support/European Help Files/pt/whdata/whtdata.js|1304
+Support/European Help Files/pt/whdata/whtdata0.htm|2225
+Support/European Help Files/pt/whdata/whtoc.htm|324
+Support/European Help Files/pt/whdata/whtoc.js|586
+Support/European Help Files/fr-fr/CD_DVD_Troubleshooting.htm|8409
+Support/European Help Files/fr-fr/Cleaning_your_CD_DVD.htm|4365
+Support/European Help Files/fr-fr/EA_Help_Fr.htm|4608
+Support/European Help Files/fr-fr/EA_Help_Fr.log|4228
+Support/European Help Files/fr-fr/EA_Help_Fr_csh.htm|2374
+Support/European Help Files/fr-fr/EA_Help_Fr_rhc.htm|2376
+Support/European Help Files/fr-fr/EA_Logo_White.GIF|5131
+Support/European Help Files/fr-fr/Emptying_Temporary_Files.htm|5736
+Support/European Help Files/fr-fr/Ending_background_tasks.htm|10180
+Support/European Help Files/fr-fr/Graphic_corruption.htm|7677
+Support/European Help Files/fr-fr/Hard_Drive_space.htm|6090
+Support/European Help Files/fr-fr/Installing_the_game.htm|7147
+Support/European Help Files/fr-fr/Manually_starting_the_game.htm|7213
+Support/European Help Files/fr-fr/Minimum_requirements.htm|10440
+Support/European Help Files/fr-fr/Monitor.htm|4949
+Support/European Help Files/fr-fr/RoboHHRE.lng|4113
+Support/European Help Files/fr-fr/Sound_card.htm|5561
+Support/European Help Files/fr-fr/Starting_the_installation_manually.htm|5492
+Support/European Help Files/fr-fr/Thumbs.db|12800
+Support/European Help Files/fr-fr/Updating_your_sound_driver.htm|6408
+Support/European Help Files/fr-fr/Updating_your_video_driver.htm|6405
+Support/European Help Files/fr-fr/Video_Card.htm|5715
+Support/European Help Files/fr-fr/Warranty.htm|8043
+Support/European Help Files/fr-fr/autorun.htm|10179
+Support/European Help Files/fr-fr/badge.gif|1001
+Support/European Help Files/fr-fr/blue_screen_.htm|6053
+Support/European Help Files/fr-fr/blueback.gif|142
+Support/European Help Files/fr-fr/book_closed.gif|153
+Support/European Help Files/fr-fr/bookopen.gif|168
+Support/European Help Files/fr-fr/cd_dvd_issues.htm|7631
+Support/European Help Files/fr-fr/cd_dvd_issues2.htm|6405
+Support/European Help Files/fr-fr/check.jpg|2278
+Support/European Help Files/fr-fr/close.gif|1114
+Support/European Help Files/fr-fr/content_h.gif|1152
+Support/European Help Files/fr-fr/content_n.gif|951
+Support/European Help Files/fr-fr/crash_issues2.htm|12912
+Support/European Help Files/fr-fr/crash_issues3.htm|11563
+Support/European Help Files/fr-fr/crashes.htm|15037
+Support/European Help Files/fr-fr/cshdat_robohelp.htm|6018
+Support/European Help Files/fr-fr/cshdat_webhelp.htm|5824
+Support/European Help Files/fr-fr/default.css|2756
+Support/European Help Files/fr-fr/default_ns.css|2974
+Support/European Help Files/fr-fr/directional.gif|1105
+Support/European Help Files/fr-fr/directx.htm|5357
+Support/European Help Files/fr-fr/display_settings.htm|5205
+Support/European Help Files/fr-fr/eHelp.xml|371
+Support/European Help Files/fr-fr/ehlpdhtm.js|125424
+Support/European Help Files/fr-fr/error_message.htm|7967
+Support/European Help Files/fr-fr/gameplay.jpg|2717
+Support/European Help Files/fr-fr/gameplay_issues.htm|7035
+Support/European Help Files/fr-fr/glossary_h.gif|1116
+Support/European Help Files/fr-fr/glossary_n.gif|905
+Support/European Help Files/fr-fr/go.gif|1145
+Support/European Help Files/fr-fr/go.jpg|2533
+Support/European Help Files/fr-fr/index_h.gif|1129
+Support/European Help Files/fr-fr/index_n.gif|707
+Support/European Help Files/fr-fr/install.jpg|3239
+Support/European Help Files/fr-fr/leftarrow.gif|1060
+Support/European Help Files/fr-fr/my_game_fails_to_start.htm|9793
+Support/European Help Files/fr-fr/page.gif|624
+Support/European Help Files/fr-fr/r01.gif|658
+Support/European Help Files/fr-fr/r02.gif|658
+Support/European Help Files/fr-fr/rightarrow.gif|1060
+Support/European Help Files/fr-fr/search_h.gif|1171
+Support/European Help Files/fr-fr/search_n.gif|960
+Support/European Help Files/fr-fr/searchweb_h.gif|1668
+Support/European Help Files/fr-fr/searchweb_n.gif|1463
+Support/European Help Files/fr-fr/starting_the_game.htm|7783
+Support/European Help Files/fr-fr/startomg.jpg|2989
+Support/European Help Files/fr-fr/urls.gif|1097
+Support/European Help Files/fr-fr/webhelp.cab|89619
+Support/European Help Files/fr-fr/webhelp.jar|134517
+Support/European Help Files/fr-fr/welcome.htm|12465
+Support/European Help Files/fr-fr/whcsh_home.htm|12247
+Support/European Help Files/fr-fr/whcshdata.htm|2088
+Support/European Help Files/fr-fr/whestart.ico|10134
+Support/European Help Files/fr-fr/whfbody.htm|1207
+Support/European Help Files/fr-fr/whfdhtml.htm|1009
+Support/European Help Files/fr-fr/whfform.htm|3225
+Support/European Help Files/fr-fr/whfhost.js|19047
+Support/European Help Files/fr-fr/whform.js|5200
+Support/European Help Files/fr-fr/whframes.js|2024
+Support/European Help Files/fr-fr/whgbody.htm|1155
+Support/European Help Files/fr-fr/whgdef.htm|2536
+Support/European Help Files/fr-fr/whgdhtml.htm|3651
+Support/European Help Files/fr-fr/whghost.js|5651
+Support/European Help Files/fr-fr/whhost.js|24727
+Support/European Help Files/fr-fr/whibody.htm|8729
+Support/European Help Files/fr-fr/whidhtml.htm|999
+Support/European Help Files/fr-fr/whiform.htm|2264
+Support/European Help Files/fr-fr/whihost.js|10860
+Support/European Help Files/fr-fr/whlang.js|12219
+Support/European Help Files/fr-fr/whmozemu.js|2019
+Support/European Help Files/fr-fr/whmsg.js|1782
+Support/European Help Files/fr-fr/whnjs.htm|1175
+Support/European Help Files/fr-fr/whphost.js|12660
+Support/European Help Files/fr-fr/whproj.htm|578
+Support/European Help Files/fr-fr/whproj.js|1491
+Support/European Help Files/fr-fr/whproj.xml|155
+Support/European Help Files/fr-fr/whproxy.js|1474
+Support/European Help Files/fr-fr/whres.xml|12824
+Support/European Help Files/fr-fr/whrstart.ico|10134
+Support/European Help Files/fr-fr/whskin_banner.htm|2191
+Support/European Help Files/fr-fr/whskin_blank.htm|211
+Support/European Help Files/fr-fr/whskin_frmset01.htm|4561
+Support/European Help Files/fr-fr/whskin_frmset010.htm|1744
+Support/European Help Files/fr-fr/whskin_homepage.htm|4608
+Support/European Help Files/fr-fr/whskin_info.htm|737
+Support/European Help Files/fr-fr/whskin_mbars.htm|1956
+Support/European Help Files/fr-fr/whskin_papplet.htm|8710
+Support/European Help Files/fr-fr/whskin_pdhtml.htm|1684
+Support/European Help Files/fr-fr/whskin_pickup.htm|6189
+Support/European Help Files/fr-fr/whskin_plist.htm|5687
+Support/European Help Files/fr-fr/whskin_tbars.htm|3842
+Support/European Help Files/fr-fr/whskin_tw.htm|1216
+Support/European Help Files/fr-fr/whst_topics.xml|2814
+Support/European Help Files/fr-fr/whstart.ico|10134
+Support/European Help Files/fr-fr/whstart.js|9552
+Support/European Help Files/fr-fr/whstub.js|3292
+Support/European Help Files/fr-fr/wht_abge.jpg|6210
+Support/European Help Files/fr-fr/wht_abgi.jpg|4967
+Support/European Help Files/fr-fr/wht_abgw.jpg|5659
+Support/European Help Files/fr-fr/wht_abte.jpg|9810
+Support/European Help Files/fr-fr/wht_abti.jpg|3863
+Support/European Help Files/fr-fr/wht_abtw.jpg|3973
+Support/European Help Files/fr-fr/wht_logo1.gif|1405
+Support/European Help Files/fr-fr/wht_logo2.gif|1393
+Support/European Help Files/fr-fr/wht_spac.gif|43
+Support/European Help Files/fr-fr/whtbar.js|46621
+Support/European Help Files/fr-fr/whtdhtml.htm|1378
+Support/European Help Files/fr-fr/whthost.js|30576
+Support/European Help Files/fr-fr/whtopic.js|15652
+Support/European Help Files/fr-fr/whutils.js|10930
+Support/European Help Files/fr-fr/whver.js|2282
+Support/European Help Files/fr-fr/whxdata/whftdata0.xml|1948
+Support/European Help Files/fr-fr/whxdata/whfts.xml|180
+Support/European Help Files/fr-fr/whxdata/whfwdata0.xml|24402
+Support/European Help Files/fr-fr/whxdata/whglo.xml|73
+Support/European Help Files/fr-fr/whxdata/whidata0.xml|91269
+Support/European Help Files/fr-fr/whxdata/whidx.xml|147
+Support/European Help Files/fr-fr/whxdata/whtdata0.xml|2262
+Support/European Help Files/fr-fr/whxdata/whtoc.xml|85
+Support/European Help Files/fr-fr/whdata/whftdata.js|458
+Support/European Help Files/fr-fr/whdata/whftdata0.htm|1829
+Support/European Help Files/fr-fr/whdata/whfts.htm|361
+Support/European Help Files/fr-fr/whdata/whfts.js|911
+Support/European Help Files/fr-fr/whdata/whfwdata.js|667
+Support/European Help Files/fr-fr/whdata/whfwdata0.htm|16002
+Support/European Help Files/fr-fr/whdata/whgdata.js|411
+Support/European Help Files/fr-fr/whdata/whglo.htm|296
+Support/European Help Files/fr-fr/whdata/whglo.js|689
+Support/European Help Files/fr-fr/whdata/whidata.js|1751
+Support/European Help Files/fr-fr/whdata/whidata0.htm|63626
+Support/European Help Files/fr-fr/whdata/whidx.htm|345
+Support/European Help Files/fr-fr/whdata/whidx.js|689
+Support/European Help Files/fr-fr/whdata/whtdata.js|1304
+Support/European Help Files/fr-fr/whdata/whtdata0.htm|2226
+Support/European Help Files/fr-fr/whdata/whtoc.htm|324
+Support/European Help Files/fr-fr/whdata/whtoc.js|586
+Support/European Help Files/es/CD_DVD_(Errores).htm|7020
+Support/European Help Files/es/CD_DVD_(Errores)2.htm|6167
+Support/European Help Files/es/CD_DVD_Troubleshooting.htm|7958
+Support/European Help Files/es/Cleaning_your_CD_DVD.htm|4326
+Support/European Help Files/es/Display_Settings.htm|5184
+Support/European Help Files/es/EA_Help_Esp.htm|4619
+Support/European Help Files/es/EA_Help_Esp.log|4287
+Support/European Help Files/es/EA_Help_Esp_csh.htm|2375
+Support/European Help Files/es/EA_Help_Esp_rhc.htm|2377
+Support/European Help Files/es/EA_Logo_White.GIF|5131
+Support/European Help Files/es/El_juego_no_se_inicia_.htm|9758
+Support/European Help Files/es/El_juego_se_bloquea.htm|12521
+Support/European Help Files/es/Emptying_Temporary_Files.htm|5445
+Support/European Help Files/es/Ending_background_tasks.htm|9053
+Support/European Help Files/es/Error_message.htm|8014
+Support/European Help Files/es/Gameplay_Issues.htm|7043
+Support/European Help Files/es/Hard_Drive_space.htm|5938
+Support/European Help Files/es/Inicio_Del_Juego.htm|7807
+Support/European Help Files/es/Instalaci_n_Del_Juego.htm|6690
+Support/European Help Files/es/La_instalaci_n_se_bloquea_.htm|13593
+Support/European Help Files/es/Manually_starting_the_game.htm|7872
+Support/European Help Files/es/Minimum_requirements.htm|10665
+Support/European Help Files/es/Monitor.htm|4947
+Support/European Help Files/es/Reproducci_n_autom_tica_.htm|10119
+Support/European Help Files/es/RoboHHRE.lng|4028
+Support/European Help Files/es/Sound_card.htm|5608
+Support/European Help Files/es/Starting_the_installation_manually.htm|5518
+Support/European Help Files/es/Thumbs.db|12800
+Support/European Help Files/es/Updating_your_sound_driver.htm|6513
+Support/European Help Files/es/Updating_your_video_driver.htm|6707
+Support/European Help Files/es/Video_Card.htm|5709
+Support/European Help Files/es/Warranty.htm|7164
+Support/European Help Files/es/Welcome.htm|11995
+Support/European Help Files/es/badge.gif|1001
+Support/European Help Files/es/blue_screen_.htm|6080
+Support/European Help Files/es/blueback.gif|142
+Support/European Help Files/es/book_closed.gif|153
+Support/European Help Files/es/bookopen.gif|168
+Support/European Help Files/es/check.jpg|2278
+Support/European Help Files/es/close.gif|1114
+Support/European Help Files/es/content_h.gif|1152
+Support/European Help Files/es/content_n.gif|951
+Support/European Help Files/es/crash_issues3.htm|9792
+Support/European Help Files/es/cshdat_robohelp.htm|6019
+Support/European Help Files/es/cshdat_webhelp.htm|5825
+Support/European Help Files/es/default.css|2756
+Support/European Help Files/es/default_ns.css|2974
+Support/European Help Files/es/directional.gif|1105
+Support/European Help Files/es/directx.htm|5252
+Support/European Help Files/es/eHelp.xml|371
+Support/European Help Files/es/ehlpdhtm.js|125424
+Support/European Help Files/es/gameplay.jpg|2717
+Support/European Help Files/es/glossary_h.gif|1116
+Support/European Help Files/es/glossary_n.gif|905
+Support/European Help Files/es/go.gif|1145
+Support/European Help Files/es/go.jpg|2533
+Support/European Help Files/es/graphic_corruption.htm|7098
+Support/European Help Files/es/index_h.gif|1129
+Support/European Help Files/es/index_n.gif|707
+Support/European Help Files/es/install.jpg|3239
+Support/European Help Files/es/leftarrow.gif|1060
+Support/European Help Files/es/page.gif|624
+Support/European Help Files/es/r01.gif|658
+Support/European Help Files/es/r02.gif|658
+Support/European Help Files/es/rightarrow.gif|1060
+Support/European Help Files/es/search_h.gif|1171
+Support/European Help Files/es/search_n.gif|960
+Support/European Help Files/es/searchweb_h.gif|1668
+Support/European Help Files/es/searchweb_n.gif|1463
+Support/European Help Files/es/startomg.jpg|2989
+Support/European Help Files/es/urls.gif|1097
+Support/European Help Files/es/webhelp.cab|89619
+Support/European Help Files/es/webhelp.jar|134517
+Support/European Help Files/es/whcsh_home.htm|12248
+Support/European Help Files/es/whcshdata.htm|2089
+Support/European Help Files/es/whestart.ico|10134
+Support/European Help Files/es/whfbody.htm|1209
+Support/European Help Files/es/whfdhtml.htm|1009
+Support/European Help Files/es/whfform.htm|3228
+Support/European Help Files/es/whfhost.js|19025
+Support/European Help Files/es/whform.js|5200
+Support/European Help Files/es/whframes.js|2024
+Support/European Help Files/es/whgbody.htm|1157
+Support/European Help Files/es/whgdef.htm|2538
+Support/European Help Files/es/whgdhtml.htm|3653
+Support/European Help Files/es/whghost.js|5651
+Support/European Help Files/es/whhost.js|24708
+Support/European Help Files/es/whibody.htm|8731
+Support/European Help Files/es/whidhtml.htm|999
+Support/European Help Files/es/whiform.htm|2280
+Support/European Help Files/es/whihost.js|10860
+Support/European Help Files/es/whlang.js|11255
+Support/European Help Files/es/whmozemu.js|2019
+Support/European Help Files/es/whmsg.js|1782
+Support/European Help Files/es/whnjs.htm|1184
+Support/European Help Files/es/whphost.js|12659
+Support/European Help Files/es/whproj.htm|578
+Support/European Help Files/es/whproj.js|1491
+Support/European Help Files/es/whproj.xml|155
+Support/European Help Files/es/whproxy.js|1474
+Support/European Help Files/es/whres.xml|11781
+Support/European Help Files/es/whrstart.ico|10134
+Support/European Help Files/es/whskin_banner.htm|2191
+Support/European Help Files/es/whskin_blank.htm|211
+Support/European Help Files/es/whskin_frmset01.htm|4561
+Support/European Help Files/es/whskin_frmset010.htm|1744
+Support/European Help Files/es/whskin_homepage.htm|4619
+Support/European Help Files/es/whskin_info.htm|738
+Support/European Help Files/es/whskin_mbars.htm|1956
+Support/European Help Files/es/whskin_papplet.htm|8695
+Support/European Help Files/es/whskin_pdhtml.htm|1684
+Support/European Help Files/es/whskin_pickup.htm|6190
+Support/European Help Files/es/whskin_plist.htm|5687
+Support/European Help Files/es/whskin_tbars.htm|3844
+Support/European Help Files/es/whskin_tw.htm|1216
+Support/European Help Files/es/whst_topics.xml|2814
+Support/European Help Files/es/whstart.ico|10134
+Support/European Help Files/es/whstart.js|9552
+Support/European Help Files/es/whstub.js|3292
+Support/European Help Files/es/wht_abge.jpg|6210
+Support/European Help Files/es/wht_abgi.jpg|4967
+Support/European Help Files/es/wht_abgw.jpg|5659
+Support/European Help Files/es/wht_abte.jpg|9810
+Support/European Help Files/es/wht_abti.jpg|3863
+Support/European Help Files/es/wht_abtw.jpg|3973
+Support/European Help Files/es/wht_logo1.gif|1405
+Support/European Help Files/es/wht_logo2.gif|1393
+Support/European Help Files/es/wht_spac.gif|43
+Support/European Help Files/es/whtbar.js|46588
+Support/European Help Files/es/whtdhtml.htm|1380
+Support/European Help Files/es/whthost.js|30574
+Support/European Help Files/es/whtopic.js|15619
+Support/European Help Files/es/whutils.js|10930
+Support/European Help Files/es/whver.js|2282
+Support/European Help Files/es/whxdata/whftdata0.xml|2045
+Support/European Help Files/es/whxdata/whfts.xml|181
+Support/European Help Files/es/whxdata/whfwdata0.xml|26607
+Support/European Help Files/es/whxdata/whglo.xml|73
+Support/European Help Files/es/whxdata/whidata0.xml|92510
+Support/European Help Files/es/whxdata/whidx.xml|148
+Support/European Help Files/es/whxdata/whtdata0.xml|2324
+Support/European Help Files/es/whxdata/whtoc.xml|85
+Support/European Help Files/es/whdata/whftdata.js|458
+Support/European Help Files/es/whdata/whftdata0.htm|1926
+Support/European Help Files/es/whdata/whfts.htm|362
+Support/European Help Files/es/whdata/whfts.js|911
+Support/European Help Files/es/whdata/whfwdata.js|667
+Support/European Help Files/es/whdata/whfwdata0.htm|17284
+Support/European Help Files/es/whdata/whgdata.js|411
+Support/European Help Files/es/whdata/whglo.htm|296
+Support/European Help Files/es/whdata/whglo.js|689
+Support/European Help Files/es/whdata/whidata.js|1751
+Support/European Help Files/es/whdata/whidata0.htm|64853
+Support/European Help Files/es/whdata/whidx.htm|346
+Support/European Help Files/es/whdata/whidx.js|689
+Support/European Help Files/es/whdata/whtdata.js|1304
+Support/European Help Files/es/whdata/whtdata0.htm|2288
+Support/European Help Files/es/whdata/whtoc.htm|324
+Support/European Help Files/es/whdata/whtoc.js|586
+Support/European Help Files/en-uk/Autorun.htm|11505
+Support/European Help Files/en-uk/Blue_Screen_.htm|7505
+Support/European Help Files/en-uk/CD_DVD_Issues.htm|8792
+Support/European Help Files/en-uk/CD_DVD_Issues2.htm|7868
+Support/European Help Files/en-uk/CD_DVD_Troubleshooting.htm|9176
+Support/European Help Files/en-uk/Cleaning_your_CD_DVD.htm|5616
+Support/European Help Files/en-uk/Crash_Issues2.htm|14023
+Support/European Help Files/en-uk/Crash_Issues3.htm|12650
+Support/European Help Files/en-uk/Crashes.htm|16059
+Support/European Help Files/en-uk/DirectX.htm|6459
+Support/European Help Files/en-uk/Display_Settings.htm|6448
+Support/European Help Files/en-uk/EA_Help_UK.htm|4603
+Support/European Help Files/en-uk/EA_Help_UK.log|4211
+Support/European Help Files/en-uk/EA_Help_UK_csh.htm|2374
+Support/European Help Files/en-uk/EA_Help_UK_rhc.htm|2376
+Support/European Help Files/en-uk/EA_Logo_White.GIF|5131
+Support/European Help Files/en-uk/Emptying_Temporary_Files.htm|6478
+Support/European Help Files/en-uk/Ending_background_tasks.htm|9336
+Support/European Help Files/en-uk/Error_message.htm|9096
+Support/European Help Files/en-uk/Gameplay_Issues.htm|8406
+Support/European Help Files/en-uk/Graphic_corruption.htm|8982
+Support/European Help Files/en-uk/Hard_Drive_space.htm|7196
+Support/European Help Files/en-uk/Installing_the_game.htm|8516
+Support/European Help Files/en-uk/Manually_starting_the_game.htm|8217
+Support/European Help Files/en-uk/Minimum_requirements.htm|12671
+Support/European Help Files/en-uk/Monitor.htm|6251
+Support/European Help Files/en-uk/My_game_fails_to_start.htm|11044
+Support/European Help Files/en-uk/RoboHHRE.lng|3586
+Support/European Help Files/en-uk/Sound_card.htm|6816
+Support/European Help Files/en-uk/Starting_the_game.htm|9150
+Support/European Help Files/en-uk/Starting_the_installation_manually.htm|6820
+Support/European Help Files/en-uk/Thumbs.db|12800
+Support/European Help Files/en-uk/Updating_your_sound_driver.htm|7587
+Support/European Help Files/en-uk/Updating_your_video_driver.htm|7388
+Support/European Help Files/en-uk/Video_Card.htm|6516
+Support/European Help Files/en-uk/Warranty.htm|9343
+Support/European Help Files/en-uk/Welcome.htm|13998
+Support/European Help Files/en-uk/badge.gif|1001
+Support/European Help Files/en-uk/blueback.gif|142
+Support/European Help Files/en-uk/book_closed.gif|153
+Support/European Help Files/en-uk/bookopen.gif|168
+Support/European Help Files/en-uk/check.jpg|2278
+Support/European Help Files/en-uk/close.gif|1114
+Support/European Help Files/en-uk/content_h.gif|1152
+Support/European Help Files/en-uk/content_n.gif|951
+Support/European Help Files/en-uk/cshdat_robohelp.htm|6018
+Support/European Help Files/en-uk/cshdat_webhelp.htm|5824
+Support/European Help Files/en-uk/default.css|2756
+Support/European Help Files/en-uk/default_ns.css|2974
+Support/European Help Files/en-uk/directional.gif|1105
+Support/European Help Files/en-uk/eHelp.xml|372
+Support/European Help Files/en-uk/ehlpdhtm.js|125424
+Support/European Help Files/en-uk/gameplay.jpg|2717
+Support/European Help Files/en-uk/glossary_h.gif|1116
+Support/European Help Files/en-uk/glossary_n.gif|905
+Support/European Help Files/en-uk/go.gif|1145
+Support/European Help Files/en-uk/go.jpg|2533
+Support/European Help Files/en-uk/index_h.gif|1129
+Support/European Help Files/en-uk/index_n.gif|707
+Support/European Help Files/en-uk/install.jpg|3239
+Support/European Help Files/en-uk/leftarrow.gif|1060
+Support/European Help Files/en-uk/page.gif|624
+Support/European Help Files/en-uk/r01.gif|658
+Support/European Help Files/en-uk/r02.gif|658
+Support/European Help Files/en-uk/rightarrow.gif|1060
+Support/European Help Files/en-uk/search_h.gif|1171
+Support/European Help Files/en-uk/search_n.gif|960
+Support/European Help Files/en-uk/searchweb_h.gif|1668
+Support/European Help Files/en-uk/searchweb_n.gif|1463
+Support/European Help Files/en-uk/startomg.jpg|2989
+Support/European Help Files/en-uk/urls.gif|1097
+Support/European Help Files/en-uk/webhelp.cab|89619
+Support/European Help Files/en-uk/webhelp.jar|134517
+Support/European Help Files/en-uk/whcsh_home.htm|12247
+Support/European Help Files/en-uk/whcshdata.htm|2088
+Support/European Help Files/en-uk/whestart.ico|10134
+Support/European Help Files/en-uk/whfbody.htm|1209
+Support/European Help Files/en-uk/whfdhtml.htm|1009
+Support/European Help Files/en-uk/whfform.htm|3219
+Support/European Help Files/en-uk/whfhost.js|19008
+Support/European Help Files/en-uk/whform.js|5200
+Support/European Help Files/en-uk/whframes.js|2024
+Support/European Help Files/en-uk/whgbody.htm|1157
+Support/European Help Files/en-uk/whgdef.htm|2538
+Support/European Help Files/en-uk/whgdhtml.htm|3650
+Support/European Help Files/en-uk/whghost.js|5651
+Support/European Help Files/en-uk/whhost.js|24701
+Support/European Help Files/en-uk/whibody.htm|8731
+Support/European Help Files/en-uk/whidhtml.htm|999
+Support/European Help Files/en-uk/whiform.htm|2262
+Support/European Help Files/en-uk/whihost.js|10860
+Support/European Help Files/en-uk/whlang.js|10847
+Support/European Help Files/en-uk/whmozemu.js|2019
+Support/European Help Files/en-uk/whmsg.js|1782
+Support/European Help Files/en-uk/whnjs.htm|1159
+Support/European Help Files/en-uk/whphost.js|12625
+Support/European Help Files/en-uk/whproj.htm|578
+Support/European Help Files/en-uk/whproj.js|1484
+Support/European Help Files/en-uk/whproj.xml|155
+Support/European Help Files/en-uk/whproxy.js|1474
+Support/European Help Files/en-uk/whres.xml|11024
+Support/European Help Files/en-uk/whrstart.ico|10134
+Support/European Help Files/en-uk/whskin_banner.htm|2191
+Support/European Help Files/en-uk/whskin_blank.htm|211
+Support/European Help Files/en-uk/whskin_frmset01.htm|4561
+Support/European Help Files/en-uk/whskin_frmset010.htm|1744
+Support/European Help Files/en-uk/whskin_homepage.htm|4603
+Support/European Help Files/en-uk/whskin_info.htm|737
+Support/European Help Files/en-uk/whskin_mbars.htm|1956
+Support/European Help Files/en-uk/whskin_papplet.htm|8686
+Support/European Help Files/en-uk/whskin_pdhtml.htm|1684
+Support/European Help Files/en-uk/whskin_pickup.htm|6170
+Support/European Help Files/en-uk/whskin_plist.htm|5687
+Support/European Help Files/en-uk/whskin_tbars.htm|3840
+Support/European Help Files/en-uk/whskin_tw.htm|1216
+Support/European Help Files/en-uk/whst_topics.xml|2814
+Support/European Help Files/en-uk/whstart.ico|10134
+Support/European Help Files/en-uk/whstart.js|9552
+Support/European Help Files/en-uk/whstub.js|3292
+Support/European Help Files/en-uk/wht_abge.jpg|6210
+Support/European Help Files/en-uk/wht_abgi.jpg|4967
+Support/European Help Files/en-uk/wht_abgw.jpg|5659
+Support/European Help Files/en-uk/wht_abte.jpg|9810
+Support/European Help Files/en-uk/wht_abti.jpg|3863
+Support/European Help Files/en-uk/wht_abtw.jpg|3973
+Support/European Help Files/en-uk/wht_logo1.gif|1405
+Support/European Help Files/en-uk/wht_logo2.gif|1393
+Support/European Help Files/en-uk/wht_spac.gif|43
+Support/European Help Files/en-uk/whtbar.js|46534
+Support/European Help Files/en-uk/whtdhtml.htm|1380
+Support/European Help Files/en-uk/whthost.js|30555
+Support/European Help Files/en-uk/whtopic.js|15562
+Support/European Help Files/en-uk/whutils.js|10930
+Support/European Help Files/en-uk/whver.js|2282
+Support/European Help Files/en-uk/whxdata/whftdata0.xml|1948
+Support/European Help Files/en-uk/whxdata/whfts.xml|181
+Support/European Help Files/en-uk/whxdata/whfwdata0.xml|18207
+Support/European Help Files/en-uk/whxdata/whglo.xml|73
+Support/European Help Files/en-uk/whxdata/whidata0.xml|4808
+Support/European Help Files/en-uk/whxdata/whidx.xml|143
+Support/European Help Files/en-uk/whxdata/whtdata0.xml|2097
+Support/European Help Files/en-uk/whxdata/whtoc.xml|85
+Support/European Help Files/en-uk/whdata/whftdata.js|458
+Support/European Help Files/en-uk/whdata/whftdata0.htm|1829
+Support/European Help Files/en-uk/whdata/whfts.htm|362
+Support/European Help Files/en-uk/whdata/whfts.js|911
+Support/European Help Files/en-uk/whdata/whfwdata.js|667
+Support/European Help Files/en-uk/whdata/whfwdata0.htm|11822
+Support/European Help Files/en-uk/whdata/whgdata.js|411
+Support/European Help Files/en-uk/whdata/whglo.htm|296
+Support/European Help Files/en-uk/whdata/whglo.js|689
+Support/European Help Files/en-uk/whdata/whidata.js|1751
+Support/European Help Files/en-uk/whdata/whidata0.htm|3573
+Support/European Help Files/en-uk/whdata/whidx.htm|341
+Support/European Help Files/en-uk/whdata/whidx.js|689
+Support/European Help Files/en-uk/whdata/whtdata.js|1304
+Support/European Help Files/en-uk/whdata/whtdata0.htm|2061
+Support/European Help Files/en-uk/whdata/whtoc.htm|324
+Support/European Help Files/en-uk/whdata/whtoc.js|586
+Support/European Help Files/Sv/CD_DVD_Troubleshooting.htm|8218
+Support/European Help Files/Sv/Cleaning_your_CD_DVD.htm|4331
+Support/European Help Files/Sv/EA_Help_Sv.htm|4609
+Support/European Help Files/Sv/EA_Help_Sv.log|4276
+Support/European Help Files/Sv/EA_Help_Sv_csh.htm|2374
+Support/European Help Files/Sv/EA_Help_Sv_rhc.htm|2376
+Support/European Help Files/Sv/EA_Logo_White.GIF|5131
+Support/European Help Files/Sv/Emptying_Temporary_Files.htm|5359
+Support/European Help Files/Sv/Ending_background_tasks.htm|7696
+Support/European Help Files/Sv/Gameplay_Issues.htm|7019
+Support/European Help Files/Sv/Graphic_corruption.htm|7606
+Support/European Help Files/Sv/Hard_Drive_space.htm|5775
+Support/European Help Files/Sv/Installing_the_game.htm|7134
+Support/European Help Files/Sv/Manually_starting_the_game.htm|6720
+Support/European Help Files/Sv/Minimum_requirements.htm|10691
+Support/European Help Files/Sv/Monitor.htm|5000
+Support/European Help Files/Sv/RoboHHRE.lng|3627
+Support/European Help Files/Sv/Sound_card.htm|5535
+Support/European Help Files/Sv/Starting_the_game.htm|7811
+Support/European Help Files/Sv/Starting_the_installation_manually.htm|5336
+Support/European Help Files/Sv/Thumbs.db|12800
+Support/European Help Files/Sv/Updating_your_sound_driver.htm|5945
+Support/European Help Files/Sv/Updating_your_video_driver.htm|5964
+Support/European Help Files/Sv/Video_Card.htm|5247
+Support/European Help Files/Sv/Warranty.htm|7243
+Support/European Help Files/Sv/Welcome.htm|12092
+Support/European Help Files/Sv/autorun.htm|10019
+Support/European Help Files/Sv/badge.gif|1001
+Support/European Help Files/Sv/blue_screen_.htm|6053
+Support/European Help Files/Sv/blueback.gif|142
+Support/European Help Files/Sv/book_closed.gif|153
+Support/European Help Files/Sv/bookopen.gif|168
+Support/European Help Files/Sv/cd_dvd_issues.htm|7528
+Support/European Help Files/Sv/cd_dvd_issues2.htm|6329
+Support/European Help Files/Sv/check.jpg|2278
+Support/European Help Files/Sv/close.gif|1114
+Support/European Help Files/Sv/content_h.gif|1152
+Support/European Help Files/Sv/content_n.gif|951
+Support/European Help Files/Sv/crash_issues2.htm|12751
+Support/European Help Files/Sv/crash_issues3.htm|11394
+Support/European Help Files/Sv/crashes.htm|14887
+Support/European Help Files/Sv/cshdat_robohelp.htm|6018
+Support/European Help Files/Sv/cshdat_webhelp.htm|5824
+Support/European Help Files/Sv/default.css|2756
+Support/European Help Files/Sv/default_ns.css|2974
+Support/European Help Files/Sv/directional.gif|1105
+Support/European Help Files/Sv/directx.htm|5407
+Support/European Help Files/Sv/display_settings.htm|5085
+Support/European Help Files/Sv/eHelp.xml|371
+Support/European Help Files/Sv/ehlpdhtm.js|125424
+Support/European Help Files/Sv/error_message.htm|7944
+Support/European Help Files/Sv/gameplay.jpg|2717
+Support/European Help Files/Sv/glossary_h.gif|1116
+Support/European Help Files/Sv/glossary_n.gif|905
+Support/European Help Files/Sv/go.gif|1145
+Support/European Help Files/Sv/go.jpg|2533
+Support/European Help Files/Sv/index_h.gif|1129
+Support/European Help Files/Sv/index_n.gif|707
+Support/European Help Files/Sv/install.jpg|3239
+Support/European Help Files/Sv/leftarrow.gif|1060
+Support/European Help Files/Sv/my_game_fails_to_start.htm|9732
+Support/European Help Files/Sv/page.gif|624
+Support/European Help Files/Sv/r01.gif|658
+Support/European Help Files/Sv/r02.gif|658
+Support/European Help Files/Sv/rightarrow.gif|1060
+Support/European Help Files/Sv/search_h.gif|1171
+Support/European Help Files/Sv/search_n.gif|960
+Support/European Help Files/Sv/searchweb_h.gif|1668
+Support/European Help Files/Sv/searchweb_n.gif|1463
+Support/European Help Files/Sv/startomg.jpg|2989
+Support/European Help Files/Sv/urls.gif|1097
+Support/European Help Files/Sv/webhelp.cab|89619
+Support/European Help Files/Sv/webhelp.jar|134517
+Support/European Help Files/Sv/whcsh_home.htm|12247
+Support/European Help Files/Sv/whcshdata.htm|2088
+Support/European Help Files/Sv/whestart.ico|10134
+Support/European Help Files/Sv/whfbody.htm|1207
+Support/European Help Files/Sv/whfdhtml.htm|1009
+Support/European Help Files/Sv/whfform.htm|3205
+Support/European Help Files/Sv/whfhost.js|19012
+Support/European Help Files/Sv/whform.js|5200
+Support/European Help Files/Sv/whframes.js|2024
+Support/European Help Files/Sv/whgbody.htm|1155
+Support/European Help Files/Sv/whgdef.htm|2536
+Support/European Help Files/Sv/whgdhtml.htm|3650
+Support/European Help Files/Sv/whghost.js|5651
+Support/European Help Files/Sv/whhost.js|24701
+Support/European Help Files/Sv/whibody.htm|8729
+Support/European Help Files/Sv/whidhtml.htm|999
+Support/European Help Files/Sv/whiform.htm|2265
+Support/European Help Files/Sv/whihost.js|10860
+Support/European Help Files/Sv/whlang.js|10956
+Support/European Help Files/Sv/whmozemu.js|2019
+Support/European Help Files/Sv/whmsg.js|1782
+Support/European Help Files/Sv/whnjs.htm|1159
+Support/European Help Files/Sv/whphost.js|12628
+Support/European Help Files/Sv/whproj.htm|578
+Support/European Help Files/Sv/whproj.js|1476
+Support/European Help Files/Sv/whproj.xml|155
+Support/European Help Files/Sv/whproxy.js|1474
+Support/European Help Files/Sv/whres.xml|11142
+Support/European Help Files/Sv/whrstart.ico|10134
+Support/European Help Files/Sv/whskin_banner.htm|2191
+Support/European Help Files/Sv/whskin_blank.htm|211
+Support/European Help Files/Sv/whskin_frmset01.htm|4561
+Support/European Help Files/Sv/whskin_frmset010.htm|1744
+Support/European Help Files/Sv/whskin_homepage.htm|4609
+Support/European Help Files/Sv/whskin_info.htm|737
+Support/European Help Files/Sv/whskin_mbars.htm|1956
+Support/European Help Files/Sv/whskin_papplet.htm|8682
+Support/European Help Files/Sv/whskin_pdhtml.htm|1684
+Support/European Help Files/Sv/whskin_pickup.htm|6168
+Support/European Help Files/Sv/whskin_plist.htm|5687
+Support/European Help Files/Sv/whskin_tbars.htm|3837
+Support/European Help Files/Sv/whskin_tw.htm|1216
+Support/European Help Files/Sv/whst_topics.xml|2814
+Support/European Help Files/Sv/whstart.ico|10134
+Support/European Help Files/Sv/whstart.js|9552
+Support/European Help Files/Sv/whstub.js|3292
+Support/European Help Files/Sv/wht_abge.jpg|6210
+Support/European Help Files/Sv/wht_abgi.jpg|4967
+Support/European Help Files/Sv/wht_abgw.jpg|5659
+Support/European Help Files/Sv/wht_abte.jpg|9810
+Support/European Help Files/Sv/wht_abti.jpg|3863
+Support/European Help Files/Sv/wht_abtw.jpg|3973
+Support/European Help Files/Sv/wht_logo1.gif|1405
+Support/European Help Files/Sv/wht_logo2.gif|1393
+Support/European Help Files/Sv/wht_spac.gif|43
+Support/European Help Files/Sv/whtbar.js|46552
+Support/European Help Files/Sv/whtdhtml.htm|1378
+Support/European Help Files/Sv/whthost.js|30562
+Support/European Help Files/Sv/whtopic.js|15586
+Support/European Help Files/Sv/whutils.js|10930
+Support/European Help Files/Sv/whver.js|2282
+Support/European Help Files/Sv/whxdata/whftdata0.xml|1948
+Support/European Help Files/Sv/whxdata/whfts.xml|182
+Support/European Help Files/Sv/whxdata/whfwdata0.xml|23005
+Support/European Help Files/Sv/whxdata/whglo.xml|73
+Support/European Help Files/Sv/whxdata/whidata0.xml|76257
+Support/European Help Files/Sv/whxdata/whidx.xml|141
+Support/European Help Files/Sv/whxdata/whtdata0.xml|2273
+Support/European Help Files/Sv/whxdata/whtoc.xml|85
+Support/European Help Files/Sv/whdata/whftdata.js|458
+Support/European Help Files/Sv/whdata/whftdata0.htm|1829
+Support/European Help Files/Sv/whdata/whfts.htm|363
+Support/European Help Files/Sv/whdata/whfts.js|911
+Support/European Help Files/Sv/whdata/whfwdata.js|667
+Support/European Help Files/Sv/whdata/whfwdata0.htm|14943
+Support/European Help Files/Sv/whdata/whgdata.js|411
+Support/European Help Files/Sv/whdata/whglo.htm|296
+Support/European Help Files/Sv/whdata/whglo.js|689
+Support/European Help Files/Sv/whdata/whidata.js|1751
+Support/European Help Files/Sv/whdata/whidata0.htm|52900
+Support/European Help Files/Sv/whdata/whidx.htm|339
+Support/European Help Files/Sv/whdata/whidx.js|689
+Support/European Help Files/Sv/whdata/whtdata.js|1304
+Support/European Help Files/Sv/whdata/whtdata0.htm|2237
+Support/European Help Files/Sv/whdata/whtoc.htm|324
+Support/European Help Files/Sv/whdata/whtoc.js|586
+Support/European Help Files/NL/CD_DVD_Troubleshooting.htm|8060
+Support/European Help Files/NL/Cleaning_your_CD_DVD.htm|4375
+Support/European Help Files/NL/EA_Help_NL.htm|4639
+Support/European Help Files/NL/EA_Help_NL.log|4253
+Support/European Help Files/NL/EA_Help_NL_csh.htm|2374
+Support/European Help Files/NL/EA_Help_NL_rhc.htm|2376
+Support/European Help Files/NL/EA_Logo_White.GIF|5131
+Support/European Help Files/NL/Emptying_Temporary_Files.htm|5345
+Support/European Help Files/NL/Ending_background_tasks.htm|9390
+Support/European Help Files/NL/Gameplay_Issues.htm|7065
+Support/European Help Files/NL/Graphic_corruption.htm|7657
+Support/European Help Files/NL/Hard_Drive_space.htm|6452
+Support/European Help Files/NL/Installing_the_game.htm|7183
+Support/European Help Files/NL/Manually_starting_the_game.htm|7811
+Support/European Help Files/NL/Minimum_requirements.htm|10400
+Support/European Help Files/NL/Monitor.htm|5587
+Support/European Help Files/NL/RoboHHRE.lng|3972
+Support/European Help Files/NL/Sound_card.htm|5619
+Support/European Help Files/NL/Starting_the_game.htm|7808
+Support/European Help Files/NL/Starting_the_installation_manually.htm|5758
+Support/European Help Files/NL/Thumbs.db|12800
+Support/European Help Files/NL/Updating_your_sound_driver.htm|6396
+Support/European Help Files/NL/Updating_your_video_driver.htm|6389
+Support/European Help Files/NL/Video_Card.htm|5551
+Support/European Help Files/NL/Warranty.htm|5721
+Support/European Help Files/NL/Welcome.htm|12024
+Support/European Help Files/NL/autorun.htm|10050
+Support/European Help Files/NL/badge.gif|1001
+Support/European Help Files/NL/blue_screen_.htm|6107
+Support/European Help Files/NL/blueback.gif|142
+Support/European Help Files/NL/book_closed.gif|153
+Support/European Help Files/NL/bookopen.gif|168
+Support/European Help Files/NL/cd_dvd_issues.htm|7723
+Support/European Help Files/NL/cd_dvd_issues2.htm|6479
+Support/European Help Files/NL/check.jpg|2278
+Support/European Help Files/NL/close.gif|1114
+Support/European Help Files/NL/content_h.gif|1152
+Support/European Help Files/NL/content_n.gif|951
+Support/European Help Files/NL/crash_issues2.htm|12951
+Support/European Help Files/NL/crash_issues3.htm|11468
+Support/European Help Files/NL/crashes.htm|15069
+Support/European Help Files/NL/cshdat_robohelp.htm|6018
+Support/European Help Files/NL/cshdat_webhelp.htm|5824
+Support/European Help Files/NL/default.css|2756
+Support/European Help Files/NL/default_ns.css|2974
+Support/European Help Files/NL/directional.gif|1105
+Support/European Help Files/NL/directx.htm|5472
+Support/European Help Files/NL/display_settings.htm|5152
+Support/European Help Files/NL/eHelp.xml|371
+Support/European Help Files/NL/ehlpdhtm.js|125424
+Support/European Help Files/NL/error_message.htm|7890
+Support/European Help Files/NL/gameplay.jpg|2717
+Support/European Help Files/NL/glossary_h.gif|1116
+Support/European Help Files/NL/glossary_n.gif|905
+Support/European Help Files/NL/go.gif|1145
+Support/European Help Files/NL/go.jpg|2533
+Support/European Help Files/NL/index_h.gif|1129
+Support/European Help Files/NL/index_n.gif|707
+Support/European Help Files/NL/install.jpg|3239
+Support/European Help Files/NL/leftarrow.gif|1060
+Support/European Help Files/NL/my_game_fails_to_start.htm|9723
+Support/European Help Files/NL/page.gif|624
+Support/European Help Files/NL/r01.gif|658
+Support/European Help Files/NL/r02.gif|658
+Support/European Help Files/NL/rightarrow.gif|1060
+Support/European Help Files/NL/search_h.gif|1171
+Support/European Help Files/NL/search_n.gif|960
+Support/European Help Files/NL/searchweb_h.gif|1668
+Support/European Help Files/NL/searchweb_n.gif|1463
+Support/European Help Files/NL/startomg.jpg|2989
+Support/European Help Files/NL/urls.gif|1097
+Support/European Help Files/NL/webhelp.cab|89619
+Support/European Help Files/NL/webhelp.jar|134517
+Support/European Help Files/NL/whcsh_home.htm|12247
+Support/European Help Files/NL/whcshdata.htm|2088
+Support/European Help Files/NL/whestart.ico|10134
+Support/European Help Files/NL/whfbody.htm|1207
+Support/European Help Files/NL/whfdhtml.htm|1009
+Support/European Help Files/NL/whfform.htm|3229
+Support/European Help Files/NL/whfhost.js|19044
+Support/European Help Files/NL/whform.js|5200
+Support/European Help Files/NL/whframes.js|2024
+Support/European Help Files/NL/whgbody.htm|1155
+Support/European Help Files/NL/whgdef.htm|2536
+Support/European Help Files/NL/whgdhtml.htm|3649
+Support/European Help Files/NL/whghost.js|5651
+Support/European Help Files/NL/whhost.js|24725
+Support/European Help Files/NL/whibody.htm|8729
+Support/European Help Files/NL/whidhtml.htm|999
+Support/European Help Files/NL/whiform.htm|2273
+Support/European Help Files/NL/whihost.js|10860
+Support/European Help Files/NL/whlang.js|13164
+Support/European Help Files/NL/whmozemu.js|2019
+Support/European Help Files/NL/whmsg.js|1782
+Support/European Help Files/NL/whnjs.htm|1153
+Support/European Help Files/NL/whphost.js|12652
+Support/European Help Files/NL/whproj.htm|578
+Support/European Help Files/NL/whproj.js|1499
+Support/European Help Files/NL/whproj.xml|155
+Support/European Help Files/NL/whproxy.js|1474
+Support/European Help Files/NL/whres.xml|13669
+Support/European Help Files/NL/whrstart.ico|10134
+Support/European Help Files/NL/whskin_banner.htm|2191
+Support/European Help Files/NL/whskin_blank.htm|211
+Support/European Help Files/NL/whskin_frmset01.htm|4561
+Support/European Help Files/NL/whskin_frmset010.htm|1744
+Support/European Help Files/NL/whskin_homepage.htm|4639
+Support/European Help Files/NL/whskin_info.htm|737
+Support/European Help Files/NL/whskin_mbars.htm|1956
+Support/European Help Files/NL/whskin_papplet.htm|8693
+Support/European Help Files/NL/whskin_pdhtml.htm|1684
+Support/European Help Files/NL/whskin_pickup.htm|6178
+Support/European Help Files/NL/whskin_plist.htm|5687
+Support/European Help Files/NL/whskin_tbars.htm|3838
+Support/European Help Files/NL/whskin_tw.htm|1216
+Support/European Help Files/NL/whst_topics.xml|2814
+Support/European Help Files/NL/whstart.ico|10134
+Support/European Help Files/NL/whstart.js|9552
+Support/European Help Files/NL/whstub.js|3292
+Support/European Help Files/NL/wht_abge.jpg|6210
+Support/European Help Files/NL/wht_abgi.jpg|4967
+Support/European Help Files/NL/wht_abgw.jpg|5659
+Support/European Help Files/NL/wht_abte.jpg|9810
+Support/European Help Files/NL/wht_abti.jpg|3863
+Support/European Help Files/NL/wht_abtw.jpg|3973
+Support/European Help Files/NL/wht_logo1.gif|1405
+Support/European Help Files/NL/wht_logo2.gif|1393
+Support/European Help Files/NL/wht_spac.gif|43
+Support/European Help Files/NL/whtbar.js|46593
+Support/European Help Files/NL/whtdhtml.htm|1378
+Support/European Help Files/NL/whthost.js|30570
+Support/European Help Files/NL/whtopic.js|15603
+Support/European Help Files/NL/whutils.js|10930
+Support/European Help Files/NL/whver.js|2282
+Support/European Help Files/NL/whxdata/whftdata0.xml|1948
+Support/European Help Files/NL/whxdata/whfts.xml|178
+Support/European Help Files/NL/whxdata/whfwdata0.xml|20395
+Support/European Help Files/NL/whxdata/whglo.xml|73
+Support/European Help Files/NL/whxdata/whidata0.xml|78305
+Support/European Help Files/NL/whxdata/whidx.xml|154
+Support/European Help Files/NL/whxdata/whtdata0.xml|2286
+Support/European Help Files/NL/whxdata/whtoc.xml|85
+Support/European Help Files/NL/whdata/whftdata.js|458
+Support/European Help Files/NL/whdata/whftdata0.htm|1829
+Support/European Help Files/NL/whdata/whfts.htm|359
+Support/European Help Files/NL/whdata/whfts.js|911
+Support/European Help Files/NL/whdata/whfwdata.js|667
+Support/European Help Files/NL/whdata/whfwdata0.htm|13425
+Support/European Help Files/NL/whdata/whgdata.js|411
+Support/European Help Files/NL/whdata/whglo.htm|296
+Support/European Help Files/NL/whdata/whglo.js|689
+Support/European Help Files/NL/whdata/whidata.js|1751
+Support/European Help Files/NL/whdata/whidata0.htm|54694
+Support/European Help Files/NL/whdata/whidx.htm|352
+Support/European Help Files/NL/whdata/whidx.js|689
+Support/European Help Files/NL/whdata/whtdata.js|1304
+Support/European Help Files/NL/whdata/whtdata0.htm|2250
+Support/European Help Files/NL/whdata/whtoc.htm|324
+Support/European Help Files/NL/whdata/whtoc.js|586
+Support/European Help Files/Fi/CD_DVD_Troubleshooting.htm|7694
+Support/European Help Files/Fi/Cleaning_your_CD_DVD.htm|4355
+Support/European Help Files/Fi/EA_Help_fi.htm|4603
+Support/European Help Files/Fi/EA_Help_fi.log|4297
+Support/European Help Files/Fi/EA_Help_fi_csh.htm|2374
+Support/European Help Files/Fi/EA_Help_fi_rhc.htm|2376
+Support/European Help Files/Fi/EA_Logo_White.GIF|5131
+Support/European Help Files/Fi/Emptying_Temporary_Files.htm|5192
+Support/European Help Files/Fi/Ending_background_tasks.htm|7901
+Support/European Help Files/Fi/Gameplay_Issues.htm|6991
+Support/European Help Files/Fi/Graphic_corruption.htm|7567
+Support/European Help Files/Fi/Hard_Drive_space.htm|5907
+Support/European Help Files/Fi/Installing_the_game.htm|7131
+Support/European Help Files/Fi/Manually_starting_the_game.htm|7073
+Support/European Help Files/Fi/Minimum_requirements.htm|11189
+Support/European Help Files/Fi/Monitor.htm|4837
+Support/European Help Files/Fi/RoboHHRE.lng|3586
+Support/European Help Files/Fi/Sound_card.htm|5619
+Support/European Help Files/Fi/Starting_the_game.htm|7804
+Support/European Help Files/Fi/Starting_the_installation_manually.htm|5373
+Support/European Help Files/Fi/Thumbs.db|12800
+Support/European Help Files/Fi/Updating_your_sound_driver.htm|6189
+Support/European Help Files/Fi/Updating_your_video_driver.htm|6217
+Support/European Help Files/Fi/Video_Card.htm|5282
+Support/European Help Files/Fi/Warranty.htm|6588
+Support/European Help Files/Fi/autorun.htm|10089
+Support/European Help Files/Fi/badge.gif|1001
+Support/European Help Files/Fi/blue_screen_.htm|6044
+Support/European Help Files/Fi/blueback.gif|142
+Support/European Help Files/Fi/book_closed.gif|153
+Support/European Help Files/Fi/bookopen.gif|168
+Support/European Help Files/Fi/cd_dvd_issues.htm|7604
+Support/European Help Files/Fi/cd_dvd_issues2.htm|6470
+Support/European Help Files/Fi/check.jpg|2278
+Support/European Help Files/Fi/close.gif|1114
+Support/European Help Files/Fi/content_h.gif|1152
+Support/European Help Files/Fi/content_n.gif|951
+Support/European Help Files/Fi/crash_issues2.htm|12731
+Support/European Help Files/Fi/crash_issues3.htm|11289
+Support/European Help Files/Fi/crashes.htm|14843
+Support/European Help Files/Fi/cshdat_robohelp.htm|6018
+Support/European Help Files/Fi/cshdat_webhelp.htm|5824
+Support/European Help Files/Fi/default.css|2756
+Support/European Help Files/Fi/default_ns.css|2974
+Support/European Help Files/Fi/directional.gif|1105
+Support/European Help Files/Fi/directx.htm|5148
+Support/European Help Files/Fi/display_settings.htm|5064
+Support/European Help Files/Fi/eHelp.xml|371
+Support/European Help Files/Fi/ehlpdhtm.js|125424
+Support/European Help Files/Fi/error_message.htm|7746
+Support/European Help Files/Fi/gameplay.jpg|2717
+Support/European Help Files/Fi/glossary_h.gif|1116
+Support/European Help Files/Fi/glossary_n.gif|905
+Support/European Help Files/Fi/go.gif|1145
+Support/European Help Files/Fi/go.jpg|2533
+Support/European Help Files/Fi/index_h.gif|1129
+Support/European Help Files/Fi/index_n.gif|707
+Support/European Help Files/Fi/install.jpg|3239
+Support/European Help Files/Fi/leftarrow.gif|1060
+Support/European Help Files/Fi/my_game_fails_to_start.htm|9641
+Support/European Help Files/Fi/page.gif|624
+Support/European Help Files/Fi/r01.gif|658
+Support/European Help Files/Fi/r02.gif|658
+Support/European Help Files/Fi/rightarrow.gif|1060
+Support/European Help Files/Fi/search_h.gif|1171
+Support/European Help Files/Fi/search_n.gif|960
+Support/European Help Files/Fi/searchweb_h.gif|1668
+Support/European Help Files/Fi/searchweb_n.gif|1463
+Support/European Help Files/Fi/startomg.jpg|2989
+Support/European Help Files/Fi/urls.gif|1097
+Support/European Help Files/Fi/webhelp.cab|89619
+Support/European Help Files/Fi/webhelp.jar|134517
+Support/European Help Files/Fi/welcome.htm|12027
+Support/European Help Files/Fi/whcsh_home.htm|12247
+Support/European Help Files/Fi/whcshdata.htm|2088
+Support/European Help Files/Fi/whestart.ico|10134
+Support/European Help Files/Fi/whfbody.htm|1207
+Support/European Help Files/Fi/whfdhtml.htm|1009
+Support/European Help Files/Fi/whfform.htm|3189
+Support/European Help Files/Fi/whfhost.js|19008
+Support/European Help Files/Fi/whform.js|5200
+Support/European Help Files/Fi/whframes.js|2024
+Support/European Help Files/Fi/whgbody.htm|1155
+Support/European Help Files/Fi/whgdef.htm|2536
+Support/European Help Files/Fi/whgdhtml.htm|3650
+Support/European Help Files/Fi/whghost.js|5651
+Support/European Help Files/Fi/whhost.js|24701
+Support/European Help Files/Fi/whibody.htm|8729
+Support/European Help Files/Fi/whidhtml.htm|999
+Support/European Help Files/Fi/whiform.htm|2242
+Support/European Help Files/Fi/whihost.js|10860
+Support/European Help Files/Fi/whlang.js|10847
+Support/European Help Files/Fi/whmozemu.js|2019
+Support/European Help Files/Fi/whmsg.js|1782
+Support/European Help Files/Fi/whnjs.htm|1159
+Support/European Help Files/Fi/whphost.js|12625
+Support/European Help Files/Fi/whproj.htm|578
+Support/European Help Files/Fi/whproj.js|1484
+Support/European Help Files/Fi/whproj.xml|155
+Support/European Help Files/Fi/whproxy.js|1474
+Support/European Help Files/Fi/whres.xml|11024
+Support/European Help Files/Fi/whrstart.ico|10134
+Support/European Help Files/Fi/whskin_banner.htm|2191
+Support/European Help Files/Fi/whskin_blank.htm|211
+Support/European Help Files/Fi/whskin_frmset01.htm|4561
+Support/European Help Files/Fi/whskin_frmset010.htm|1744
+Support/European Help Files/Fi/whskin_homepage.htm|4603
+Support/European Help Files/Fi/whskin_info.htm|737
+Support/European Help Files/Fi/whskin_mbars.htm|1956
+Support/European Help Files/Fi/whskin_papplet.htm|8686
+Support/European Help Files/Fi/whskin_pdhtml.htm|1684
+Support/European Help Files/Fi/whskin_pickup.htm|6168
+Support/European Help Files/Fi/whskin_plist.htm|5687
+Support/European Help Files/Fi/whskin_tbars.htm|3846
+Support/European Help Files/Fi/whskin_tw.htm|1216
+Support/European Help Files/Fi/whst_topics.xml|2814
+Support/European Help Files/Fi/whstart.ico|10134
+Support/European Help Files/Fi/whstart.js|9552
+Support/European Help Files/Fi/whstub.js|3292
+Support/European Help Files/Fi/wht_abge.jpg|6210
+Support/European Help Files/Fi/wht_abgi.jpg|4967
+Support/European Help Files/Fi/wht_abgw.jpg|5659
+Support/European Help Files/Fi/wht_abte.jpg|9810
+Support/European Help Files/Fi/wht_abti.jpg|3863
+Support/European Help Files/Fi/wht_abtw.jpg|3973
+Support/European Help Files/Fi/wht_logo1.gif|1405
+Support/European Help Files/Fi/wht_logo2.gif|1393
+Support/European Help Files/Fi/wht_spac.gif|43
+Support/European Help Files/Fi/whtbar.js|46534
+Support/European Help Files/Fi/whtdhtml.htm|1378
+Support/European Help Files/Fi/whthost.js|30555
+Support/European Help Files/Fi/whtopic.js|15562
+Support/European Help Files/Fi/whutils.js|10930
+Support/European Help Files/Fi/whver.js|2282
+Support/European Help Files/Fi/whxdata/whftdata0.xml|1948
+Support/European Help Files/Fi/whxdata/whfts.xml|179
+Support/European Help Files/Fi/whxdata/whfwdata0.xml|36045
+Support/European Help Files/Fi/whxdata/whglo.xml|73
+Support/European Help Files/Fi/whxdata/whidata0.xml|59824
+Support/European Help Files/Fi/whxdata/whidx.xml|228
+Support/European Help Files/Fi/whxdata/whtdata0.xml|2226
+Support/European Help Files/Fi/whxdata/whtoc.xml|85
+Support/European Help Files/Fi/whdata/whftdata.js|458
+Support/European Help Files/Fi/whdata/whftdata0.htm|1829
+Support/European Help Files/Fi/whdata/whfts.htm|360
+Support/European Help Files/Fi/whdata/whfts.js|911
+Support/European Help Files/Fi/whdata/whfwdata.js|667
+Support/European Help Files/Fi/whdata/whfwdata0.htm|23498
+Support/European Help Files/Fi/whdata/whgdata.js|411
+Support/European Help Files/Fi/whdata/whglo.htm|296
+Support/European Help Files/Fi/whdata/whglo.js|689
+Support/European Help Files/Fi/whdata/whidata.js|1751
+Support/European Help Files/Fi/whdata/whidata0.htm|45055
+Support/European Help Files/Fi/whdata/whidx.htm|426
+Support/European Help Files/Fi/whdata/whidx.js|689
+Support/European Help Files/Fi/whdata/whtdata.js|1304
+Support/European Help Files/Fi/whdata/whtdata0.htm|2190
+Support/European Help Files/Fi/whdata/whtoc.htm|324
+Support/European Help Files/Fi/whdata/whtoc.js|586
+Support/European Help Files/De/CD_DVD_Troubleshooting.htm|8487
+Support/European Help Files/De/Cleaning_your_CD_DVD.htm|4310
+Support/European Help Files/De/EA_Help_De.htm|4632
+Support/European Help Files/De/EA_Help_De.log|4320
+Support/European Help Files/De/EA_Help_De_csh.htm|2374
+Support/European Help Files/De/EA_Help_De_rhc.htm|2376
+Support/European Help Files/De/EA_Logo_White.GIF|5131
+Support/European Help Files/De/Emptying_Temporary_Files.htm|5445
+Support/European Help Files/De/Ending_background_tasks.htm|8284
+Support/European Help Files/De/Graphic_corruption.htm|7634
+Support/European Help Files/De/Hard_Drive_space.htm|6727
+Support/European Help Files/De/Installing_the_game.htm|7178
+Support/European Help Files/De/Manually_starting_the_game.htm|7325
+Support/European Help Files/De/Minimum_requirements.htm|10370
+Support/European Help Files/De/Monitor.htm|5082
+Support/European Help Files/De/RoboHHRE.lng|4056
+Support/European Help Files/De/Sound_card.htm|5793
+Support/European Help Files/De/Starting_the_installation_manually.htm|5627
+Support/European Help Files/De/Thumbs.db|12800
+Support/European Help Files/De/Updating_your_sound_driver.htm|6718
+Support/European Help Files/De/Updating_your_video_driver.htm|6731
+Support/European Help Files/De/Video_Card.htm|5411
+Support/European Help Files/De/Welcome.htm|12338
+Support/European Help Files/De/autorun.htm|10090
+Support/European Help Files/De/badge.gif|1001
+Support/European Help Files/De/blue_screen_.htm|6142
+Support/European Help Files/De/blueback.gif|142
+Support/European Help Files/De/book_closed.gif|153
+Support/European Help Files/De/bookopen.gif|168
+Support/European Help Files/De/cd_dvd_issues.htm|7680
+Support/European Help Files/De/cd_dvd_issues2.htm|6496
+Support/European Help Files/De/check.jpg|2278
+Support/European Help Files/De/close.gif|1114
+Support/European Help Files/De/content_h.gif|1152
+Support/European Help Files/De/content_n.gif|951
+Support/European Help Files/De/crash_issues2.htm|13089
+Support/European Help Files/De/crash_issues3.htm|11511
+Support/European Help Files/De/crashes.htm|15311
+Support/European Help Files/De/cshdat_robohelp.htm|6018
+Support/European Help Files/De/cshdat_webhelp.htm|5824
+Support/European Help Files/De/default.css|2756
+Support/European Help Files/De/default_ns.css|2974
+Support/European Help Files/De/directional.gif|1105
+Support/European Help Files/De/directx.htm|5380
+Support/European Help Files/De/display_settings.htm|5397
+Support/European Help Files/De/eHelp.xml|371
+Support/European Help Files/De/ehlpdhtm.js|125424
+Support/European Help Files/De/error_message.htm|8038
+Support/European Help Files/De/gameplay.jpg|2717
+Support/European Help Files/De/gameplay_issues.htm|7034
+Support/European Help Files/De/glossary_h.gif|1116
+Support/European Help Files/De/glossary_n.gif|905
+Support/European Help Files/De/go.gif|1145
+Support/European Help Files/De/go.jpg|2533
+Support/European Help Files/De/index_h.gif|1129
+Support/European Help Files/De/index_n.gif|707
+Support/European Help Files/De/install.jpg|3239
+Support/European Help Files/De/leftarrow.gif|1060
+Support/European Help Files/De/my_game_fails_to_start.htm|9838
+Support/European Help Files/De/page.gif|624
+Support/European Help Files/De/r01.gif|658
+Support/European Help Files/De/r02.gif|658
+Support/European Help Files/De/rightarrow.gif|1060
+Support/European Help Files/De/search_h.gif|1171
+Support/European Help Files/De/search_n.gif|960
+Support/European Help Files/De/searchweb_h.gif|1668
+Support/European Help Files/De/searchweb_n.gif|1463
+Support/European Help Files/De/starting_the_game.htm|7804
+Support/European Help Files/De/startomg.jpg|2989
+Support/European Help Files/De/urls.gif|1097
+Support/European Help Files/De/warranty.htm|7798
+Support/European Help Files/De/webhelp.cab|89619
+Support/European Help Files/De/webhelp.jar|134517
+Support/European Help Files/De/whcsh_home.htm|12247
+Support/European Help Files/De/whcshdata.htm|2088
+Support/European Help Files/De/whestart.ico|10134
+Support/European Help Files/De/whfbody.htm|1207
+Support/European Help Files/De/whfdhtml.htm|1009
+Support/European Help Files/De/whfform.htm|3242
+Support/European Help Files/De/whfhost.js|19043
+Support/European Help Files/De/whform.js|5200
+Support/European Help Files/De/whframes.js|2024
+Support/European Help Files/De/whgbody.htm|1155
+Support/European Help Files/De/whgdef.htm|2536
+Support/European Help Files/De/whgdhtml.htm|3653
+Support/European Help Files/De/whghost.js|5651
+Support/European Help Files/De/whhost.js|24711
+Support/European Help Files/De/whibody.htm|8729
+Support/European Help Files/De/whidhtml.htm|999
+Support/European Help Files/De/whiform.htm|2276
+Support/European Help Files/De/whihost.js|10860
+Support/European Help Files/De/whlang.js|15304
+Support/European Help Files/De/whmozemu.js|2019
+Support/European Help Files/De/whmsg.js|1782
+Support/European Help Files/De/whnjs.htm|1170
+Support/European Help Files/De/whphost.js|12629
+Support/European Help Files/De/whproj.htm|578
+Support/European Help Files/De/whproj.js|1495
+Support/European Help Files/De/whproj.xml|155
+Support/European Help Files/De/whproxy.js|1474
+Support/European Help Files/De/whres.xml|15877
+Support/European Help Files/De/whrstart.ico|10134
+Support/European Help Files/De/whskin_banner.htm|2191
+Support/European Help Files/De/whskin_blank.htm|211
+Support/European Help Files/De/whskin_frmset01.htm|4561
+Support/European Help Files/De/whskin_frmset010.htm|1744
+Support/European Help Files/De/whskin_homepage.htm|4632
+Support/European Help Files/De/whskin_info.htm|737
+Support/European Help Files/De/whskin_mbars.htm|1956
+Support/European Help Files/De/whskin_papplet.htm|8717
+Support/European Help Files/De/whskin_pdhtml.htm|1684
+Support/European Help Files/De/whskin_pickup.htm|6198
+Support/European Help Files/De/whskin_plist.htm|5687
+Support/European Help Files/De/whskin_tbars.htm|3850
+Support/European Help Files/De/whskin_tw.htm|1216
+Support/European Help Files/De/whst_topics.xml|2814
+Support/European Help Files/De/whstart.ico|10134
+Support/European Help Files/De/whstart.js|9552
+Support/European Help Files/De/whstub.js|3292
+Support/European Help Files/De/wht_abge.jpg|6210
+Support/European Help Files/De/wht_abgi.jpg|4967
+Support/European Help Files/De/wht_abgw.jpg|5659
+Support/European Help Files/De/wht_abte.jpg|9810
+Support/European Help Files/De/wht_abti.jpg|3863
+Support/European Help Files/De/wht_abtw.jpg|3973
+Support/European Help Files/De/wht_logo1.gif|1405
+Support/European Help Files/De/wht_logo2.gif|1393
+Support/European Help Files/De/wht_spac.gif|43
+Support/European Help Files/De/whtbar.js|46589
+Support/European Help Files/De/whtdhtml.htm|1378
+Support/European Help Files/De/whthost.js|30575
+Support/European Help Files/De/whtopic.js|15611
+Support/European Help Files/De/whutils.js|10930
+Support/European Help Files/De/whver.js|2282
+Support/European Help Files/De/whxdata/whftdata0.xml|1948
+Support/European Help Files/De/whxdata/whfts.xml|183
+Support/European Help Files/De/whxdata/whfwdata0.xml|27242
+Support/European Help Files/De/whxdata/whglo.xml|73
+Support/European Help Files/De/whxdata/whidata0.xml|89727
+Support/European Help Files/De/whxdata/whidx.xml|154
+Support/European Help Files/De/whxdata/whtdata0.xml|2198
+Support/European Help Files/De/whxdata/whtoc.xml|85
+Support/European Help Files/De/whdata/whftdata.js|458
+Support/European Help Files/De/whdata/whftdata0.htm|1829
+Support/European Help Files/De/whdata/whfts.htm|364
+Support/European Help Files/De/whdata/whfts.js|911
+Support/European Help Files/De/whdata/whfwdata.js|667
+Support/European Help Files/De/whdata/whfwdata0.htm|17997
+Support/European Help Files/De/whdata/whgdata.js|411
+Support/European Help Files/De/whdata/whglo.htm|296
+Support/European Help Files/De/whdata/whglo.js|689
+Support/European Help Files/De/whdata/whidata.js|1751
+Support/European Help Files/De/whdata/whidata0.htm|63397
+Support/European Help Files/De/whdata/whidx.htm|352
+Support/European Help Files/De/whdata/whidx.js|689
+Support/European Help Files/De/whdata/whtdata.js|1304
+Support/European Help Files/De/whdata/whtdata0.htm|2162
+Support/European Help Files/De/whdata/whtoc.htm|324
+Support/European Help Files/De/whdata/whtoc.js|586
+Support/European Help Files/Da/CD_DVD_Troubleshooting.htm|8025
+Support/European Help Files/Da/Cleaning_your_CD_DVD.htm|4322
+Support/European Help Files/Da/EA_Help_Da.htm|4604
+Support/European Help Files/Da/EA_Help_Da.log|4299
+Support/European Help Files/Da/EA_Help_Da_csh.htm|2374
+Support/European Help Files/Da/EA_Help_Da_rhc.htm|2376
+Support/European Help Files/Da/EA_Logo_White.GIF|5131
+Support/European Help Files/Da/Emptying_Temporary_Files.htm|6333
+Support/European Help Files/Da/Ending_background_tasks.htm|7955
+Support/European Help Files/Da/Graphic_corruption.htm|7610
+Support/European Help Files/Da/Hard_Drive_space.htm|5877
+Support/European Help Files/Da/Installing_the_game.htm|7184
+Support/European Help Files/Da/Manually_starting_the_game.htm|6951
+Support/European Help Files/Da/Minimum_requirements.htm|10248
+Support/European Help Files/Da/Monitor.htm|4847
+Support/European Help Files/Da/RoboHHRE.lng|3667
+Support/European Help Files/Da/Sound_card.htm|5414
+Support/European Help Files/Da/Starting_the_installation_manually.htm|5455
+Support/European Help Files/Da/Thumbs.db|12800
+Support/European Help Files/Da/Updating_your_sound_driver.htm|6078
+Support/European Help Files/Da/Updating_your_video_driver.htm|6102
+Support/European Help Files/Da/Video_Card.htm|5264
+Support/European Help Files/Da/Warranty.htm|6556
+Support/European Help Files/Da/autorun.htm|10011
+Support/European Help Files/Da/badge.gif|1001
+Support/European Help Files/Da/blue_screen_.htm|6041
+Support/European Help Files/Da/blueback.gif|142
+Support/European Help Files/Da/book_closed.gif|153
+Support/European Help Files/Da/bookopen.gif|168
+Support/European Help Files/Da/cd_dvd_issues.htm|7617
+Support/European Help Files/Da/cd_dvd_issues2.htm|6401
+Support/European Help Files/Da/check.jpg|2278
+Support/European Help Files/Da/close.gif|1114
+Support/European Help Files/Da/content_h.gif|1152
+Support/European Help Files/Da/content_n.gif|951
+Support/European Help Files/Da/crash_issues2.htm|12892
+Support/European Help Files/Da/crash_issues3.htm|11390
+Support/European Help Files/Da/crashes.htm|15074
+Support/European Help Files/Da/cshdat_robohelp.htm|6018
+Support/European Help Files/Da/cshdat_webhelp.htm|5824
+Support/European Help Files/Da/default.css|2756
+Support/European Help Files/Da/default_ns.css|2974
+Support/European Help Files/Da/directional.gif|1105
+Support/European Help Files/Da/directx.htm|5249
+Support/European Help Files/Da/display_settings.htm|5077
+Support/European Help Files/Da/eHelp.xml|371
+Support/European Help Files/Da/ehlpdhtm.js|125424
+Support/European Help Files/Da/error_message.htm|7838
+Support/European Help Files/Da/gameplay.jpg|2717
+Support/European Help Files/Da/gameplay_issues.htm|7028
+Support/European Help Files/Da/glossary_h.gif|1116
+Support/European Help Files/Da/glossary_n.gif|905
+Support/European Help Files/Da/go.gif|1145
+Support/European Help Files/Da/go.jpg|2533
+Support/European Help Files/Da/index_h.gif|1129
+Support/European Help Files/Da/index_n.gif|707
+Support/European Help Files/Da/install.jpg|3239
+Support/European Help Files/Da/leftarrow.gif|1060
+Support/European Help Files/Da/my_game_fails_to_start.htm|9720
+Support/European Help Files/Da/page.gif|624
+Support/European Help Files/Da/r01.gif|658
+Support/European Help Files/Da/r02.gif|658
+Support/European Help Files/Da/rightarrow.gif|1060
+Support/European Help Files/Da/search_h.gif|1171
+Support/European Help Files/Da/search_n.gif|960
+Support/European Help Files/Da/searchweb_h.gif|1668
+Support/European Help Files/Da/searchweb_n.gif|1463
+Support/European Help Files/Da/starting_the_game.htm|7812
+Support/European Help Files/Da/startomg.jpg|2989
+Support/European Help Files/Da/urls.gif|1097
+Support/European Help Files/Da/webhelp.cab|89619
+Support/European Help Files/Da/webhelp.jar|134517
+Support/European Help Files/Da/welcome.htm|12146
+Support/European Help Files/Da/whcsh_home.htm|12247
+Support/European Help Files/Da/whcshdata.htm|2088
+Support/European Help Files/Da/whestart.ico|10134
+Support/European Help Files/Da/whfbody.htm|1207
+Support/European Help Files/Da/whfdhtml.htm|1009
+Support/European Help Files/Da/whfform.htm|3227
+Support/European Help Files/Da/whfhost.js|19005
+Support/European Help Files/Da/whform.js|5200
+Support/European Help Files/Da/whframes.js|2024
+Support/European Help Files/Da/whgbody.htm|1155
+Support/European Help Files/Da/whgdef.htm|2536
+Support/European Help Files/Da/whgdhtml.htm|3652
+Support/European Help Files/Da/whghost.js|5651
+Support/European Help Files/Da/whhost.js|24695
+Support/European Help Files/Da/whibody.htm|8729
+Support/European Help Files/Da/whidhtml.htm|999
+Support/European Help Files/Da/whiform.htm|2269
+Support/European Help Files/Da/whihost.js|10860
+Support/European Help Files/Da/whlang.js|11070
+Support/European Help Files/Da/whmozemu.js|2019
+Support/European Help Files/Da/whmsg.js|1782
+Support/European Help Files/Da/whnjs.htm|1163
+Support/European Help Files/Da/whphost.js|12619
+Support/European Help Files/Da/whproj.htm|578
+Support/European Help Files/Da/whproj.js|1482
+Support/European Help Files/Da/whproj.xml|155
+Support/European Help Files/Da/whproxy.js|1474
+Support/European Help Files/Da/whres.xml|11293
+Support/European Help Files/Da/whrstart.ico|10134
+Support/European Help Files/Da/whskin_banner.htm|2191
+Support/European Help Files/Da/whskin_blank.htm|211
+Support/European Help Files/Da/whskin_frmset01.htm|4561
+Support/European Help Files/Da/whskin_frmset010.htm|1744
+Support/European Help Files/Da/whskin_homepage.htm|4604
+Support/European Help Files/Da/whskin_info.htm|737
+Support/European Help Files/Da/whskin_mbars.htm|1956
+Support/European Help Files/Da/whskin_papplet.htm|8683
+Support/European Help Files/Da/whskin_pdhtml.htm|1684
+Support/European Help Files/Da/whskin_pickup.htm|6168
+Support/European Help Files/Da/whskin_plist.htm|5687
+Support/European Help Files/Da/whskin_tbars.htm|3841
+Support/European Help Files/Da/whskin_tw.htm|1216
+Support/European Help Files/Da/whst_topics.xml|2814
+Support/European Help Files/Da/whstart.ico|10134
+Support/European Help Files/Da/whstart.js|9552
+Support/European Help Files/Da/whstub.js|3292
+Support/European Help Files/Da/wht_abge.jpg|6210
+Support/European Help Files/Da/wht_abgi.jpg|4967
+Support/European Help Files/Da/wht_abgw.jpg|5659
+Support/European Help Files/Da/wht_abte.jpg|9810
+Support/European Help Files/Da/wht_abti.jpg|3863
+Support/European Help Files/Da/wht_abtw.jpg|3973
+Support/European Help Files/Da/wht_logo1.gif|1405
+Support/European Help Files/Da/wht_logo2.gif|1393
+Support/European Help Files/Da/wht_spac.gif|43
+Support/European Help Files/Da/whtbar.js|46557
+Support/European Help Files/Da/whtdhtml.htm|1378
+Support/European Help Files/Da/whthost.js|30561
+Support/European Help Files/Da/whtopic.js|15583
+Support/European Help Files/Da/whutils.js|10930
+Support/European Help Files/Da/whver.js|2282
+Support/European Help Files/Da/whxdata/whftdata0.xml|1948
+Support/European Help Files/Da/whxdata/whfts.xml|181
+Support/European Help Files/Da/whxdata/whfwdata0.xml|26038
+Support/European Help Files/Da/whxdata/whglo.xml|73
+Support/European Help Files/Da/whxdata/whidata0.xml|86053
+Support/European Help Files/Da/whxdata/whidx.xml|150
+Support/European Help Files/Da/whxdata/whtdata0.xml|2265
+Support/European Help Files/Da/whxdata/whtoc.xml|85
+Support/European Help Files/Da/whdata/whftdata.js|458
+Support/European Help Files/Da/whdata/whftdata0.htm|1829
+Support/European Help Files/Da/whdata/whfts.htm|362
+Support/European Help Files/Da/whdata/whfts.js|911
+Support/European Help Files/Da/whdata/whfwdata.js|667
+Support/European Help Files/Da/whdata/whfwdata0.htm|16819
+Support/European Help Files/Da/whdata/whgdata.js|411
+Support/European Help Files/Da/whdata/whglo.htm|296
+Support/European Help Files/Da/whdata/whglo.js|689
+Support/European Help Files/Da/whdata/whidata.js|1751
+Support/European Help Files/Da/whdata/whidata0.htm|60801
+Support/European Help Files/Da/whdata/whidx.htm|348
+Support/European Help Files/Da/whdata/whidx.js|689
+Support/European Help Files/Da/whdata/whtdata.js|1304
+Support/European Help Files/Da/whdata/whtdata0.htm|2229
+Support/European Help Files/Da/whdata/whtoc.htm|324
+Support/European Help Files/Da/whdata/whtoc.js|586
+Support/EA Help/D3D.JPG|9758
+Support/EA Help/DXDisplay.JPG|3483
+Support/EA Help/DisplayDriver.JPG|8633
+Support/EA Help/EAhome07_03.gif|3155
+Support/EA Help/Electronic Arts Technical Support.log|6497
+Support/EA Help/Electronic_Arts_Technical_Support.htm|4626
+Support/EA Help/Electronic_Arts_Technical_Support_csh.htm|2397
+Support/EA Help/Electronic_Arts_Technical_Support_rhc.htm|2399
+Support/EA Help/HtmlHelp.css|1978
+Support/EA Help/RoboHHRE.lng|3586
+Support/EA Help/Welcome.htm|14599
+Support/EA Help/book_open.gif|573
+Support/EA Help/bookclosed.gif|558
+Support/EA Help/close.gif|1109
+Support/EA Help/content.gif|1205
+Support/EA Help/cshdat_robohelp.htm|6041
+Support/EA Help/cshdat_webhelp.htm|5847
+Support/EA Help/default.css|3138
+Support/EA Help/default_ns.css|3508
+Support/EA Help/deletefiles.JPG|12118
+Support/EA Help/directional.gif|1100
+Support/EA Help/eHelp.xml|371
+Support/EA Help/ehlpdhtm.js|125562
+Support/EA Help/go.gif|1145
+Support/EA Help/gray-left.gif|1077
+Support/EA Help/gray-rt.gif|1076
+Support/EA Help/greyback.gif|590
+Support/EA Help/index.gif|637
+Support/EA Help/left-ar.gif|1064
+Support/EA Help/other_index.gif|650
+Support/EA Help/page.gif|1035
+Support/EA Help/right-ar.gif|1065
+Support/EA Help/search.gif|1101
+Support/EA Help/tempintfiles.JPG|31477
+Support/EA Help/urls.gif|1077
+Support/EA Help/webhelp.cab|89619
+Support/EA Help/webhelp.jar|134517
+Support/EA Help/websearch.gif|1137
+Support/EA Help/whcsh_home.htm|12270
+Support/EA Help/whcshdata.htm|2115
+Support/EA Help/whestart.ico|10134
+Support/EA Help/whfbody.htm|1209
+Support/EA Help/whfdhtml.htm|1009
+Support/EA Help/whfform.htm|3219
+Support/EA Help/whfhost.js|19008
+Support/EA Help/whform.js|5200
+Support/EA Help/whframes.js|2024
+Support/EA Help/whgbody.htm|1157
+Support/EA Help/whgdef.htm|2538
+Support/EA Help/whgdhtml.htm|3650
+Support/EA Help/whghost.js|5651
+Support/EA Help/whhost.js|24701
+Support/EA Help/whibody.htm|8731
+Support/EA Help/whidhtml.htm|999
+Support/EA Help/whiform.htm|2262
+Support/EA Help/whihost.js|10860
+Support/EA Help/whlang.js|10847
+Support/EA Help/whmozemu.js|2019
+Support/EA Help/whmsg.js|1782
+Support/EA Help/whnjs.htm|1182
+Support/EA Help/whphost.js|12625
+Support/EA Help/whproj.htm|578
+Support/EA Help/whproj.js|1484
+Support/EA Help/whproj.xml|155
+Support/EA Help/whproxy.js|1474
+Support/EA Help/whres.xml|11024
+Support/EA Help/whrstart.ico|10134
+Support/EA Help/whskin_banner.htm|2331
+Support/EA Help/whskin_blank.htm|211
+Support/EA Help/whskin_frmset01.htm|4561
+Support/EA Help/whskin_frmset010.htm|1744
+Support/EA Help/whskin_homepage.htm|4626
+Support/EA Help/whskin_info.htm|756
+Support/EA Help/whskin_mbars.htm|1994
+Support/EA Help/whskin_papplet.htm|8686
+Support/EA Help/whskin_pdhtml.htm|1684
+Support/EA Help/whskin_pickup.htm|6170
+Support/EA Help/whskin_plist.htm|5687
+Support/EA Help/whskin_tbars.htm|3829
+Support/EA Help/whskin_tw.htm|1216
+Support/EA Help/whst_topics.xml|2814
+Support/EA Help/whstart.ico|10134
+Support/EA Help/whstart.js|9552
+Support/EA Help/whstub.js|3292
+Support/EA Help/wht_abge.jpg|6210
+Support/EA Help/wht_abgi.jpg|4967
+Support/EA Help/wht_abgw.jpg|5659
+Support/EA Help/wht_abte.jpg|9810
+Support/EA Help/wht_abti.jpg|3863
+Support/EA Help/wht_abtw.jpg|3973
+Support/EA Help/wht_fts_h.gif|188
+Support/EA Help/wht_fts_n.gif|188
+Support/EA Help/wht_glo_h.gif|142
+Support/EA Help/wht_glo_n.gif|142
+Support/EA Help/wht_go.gif|260
+Support/EA Help/wht_hide.gif|842
+Support/EA Help/wht_idx_h.gif|168
+Support/EA Help/wht_idx_n.gif|168
+Support/EA Help/wht_logo1.gif|1405
+Support/EA Help/wht_logo2.gif|1393
+Support/EA Help/wht_next.gif|73
+Support/EA Help/wht_next_g.gif|73
+Support/EA Help/wht_prev.gif|73
+Support/EA Help/wht_prev_g.gif|73
+Support/EA Help/wht_spac.gif|43
+Support/EA Help/wht_sync.gif|846
+Support/EA Help/wht_tab0.gif|285
+Support/EA Help/wht_tab1.gif|237
+Support/EA Help/wht_tab2.gif|226
+Support/EA Help/wht_tab3.gif|209
+Support/EA Help/wht_tab4.gif|198
+Support/EA Help/wht_tab5.gif|221
+Support/EA Help/wht_tab6.gif|212
+Support/EA Help/wht_tab7.gif|236
+Support/EA Help/wht_tab8.gif|225
+Support/EA Help/wht_toc_h.gif|204
+Support/EA Help/wht_toc_n.gif|195
+Support/EA Help/wht_ws.gif|973
+Support/EA Help/wht_ws_g.gif|949
+Support/EA Help/whtbar.js|46534
+Support/EA Help/whtdhtml.htm|1380
+Support/EA Help/whthost.js|30555
+Support/EA Help/whtopic.js|15562
+Support/EA Help/whutils.js|10930
+Support/EA Help/whver.js|2282
+Support/EA Help/whxdata/whftdata0.xml|4543
+Support/EA Help/whxdata/whfts.xml|178
+Support/EA Help/whxdata/whfwdata0.xml|33335
+Support/EA Help/whxdata/whglo.xml|73
+Support/EA Help/whxdata/whidata0.xml|23531
+Support/EA Help/whxdata/whidx.xml|147
+Support/EA Help/whxdata/whtdata0.xml|5102
+Support/EA Help/whxdata/whtoc.xml|85
+Support/EA Help/whgdata/whexpbar.gif|67
+Support/EA Help/whgdata/whlstf0.htm|28293
+Support/EA Help/whgdata/whlstf1.htm|30249
+Support/EA Help/whgdata/whlstf10.htm|17464
+Support/EA Help/whgdata/whlstf2.htm|28993
+Support/EA Help/whgdata/whlstf3.htm|30070
+Support/EA Help/whgdata/whlstf4.htm|31460
+Support/EA Help/whgdata/whlstf5.htm|28502
+Support/EA Help/whgdata/whlstf6.htm|30594
+Support/EA Help/whgdata/whlstf7.htm|28288
+Support/EA Help/whgdata/whlstf8.htm|30540
+Support/EA Help/whgdata/whlstf9.htm|29172
+Support/EA Help/whgdata/whlstfl0.htm|3014
+Support/EA Help/whgdata/whlstfl1.htm|2589
+Support/EA Help/whgdata/whlstfl10.htm|2249
+Support/EA Help/whgdata/whlstfl11.htm|2249
+Support/EA Help/whgdata/whlstfl12.htm|2419
+Support/EA Help/whgdata/whlstfl13.htm|2249
+Support/EA Help/whgdata/whlstfl14.htm|2674
+Support/EA Help/whgdata/whlstfl15.htm|2674
+Support/EA Help/whgdata/whlstfl16.htm|2334
+Support/EA Help/whgdata/whlstfl17.htm|3099
+Support/EA Help/whgdata/whlstfl18.htm|2929
+Support/EA Help/whgdata/whlstfl19.htm|2249
+Support/EA Help/whgdata/whlstfl2.htm|2844
+Support/EA Help/whgdata/whlstfl20.htm|2334
+Support/EA Help/whgdata/whlstfl21.htm|2510
+Support/EA Help/whgdata/whlstfl22.htm|2081
+Support/EA Help/whgdata/whlstfl23.htm|2167
+Support/EA Help/whgdata/whlstfl3.htm|2589
+Support/EA Help/whgdata/whlstfl4.htm|2929
+Support/EA Help/whgdata/whlstfl5.htm|2419
+Support/EA Help/whgdata/whlstfl6.htm|2589
+Support/EA Help/whgdata/whlstfl7.htm|2504
+Support/EA Help/whgdata/whlstfl8.htm|2674
+Support/EA Help/whgdata/whlstfl9.htm|2079
+Support/EA Help/whgdata/whlstg0.htm|1629
+Support/EA Help/whgdata/whlsti0.htm|26108
+Support/EA Help/whgdata/whlstt0.htm|2845
+Support/EA Help/whgdata/whlstt1.htm|3645
+Support/EA Help/whgdata/whlstt10.htm|3529
+Support/EA Help/whgdata/whlstt11.htm|4117
+Support/EA Help/whgdata/whlstt12.htm|4287
+Support/EA Help/whgdata/whlstt2.htm|3752
+Support/EA Help/whgdata/whlstt3.htm|4145
+Support/EA Help/whgdata/whlstt4.htm|4487
+Support/EA Help/whgdata/whlstt5.htm|4329
+Support/EA Help/whgdata/whlstt6.htm|3459
+Support/EA Help/whgdata/whlstt7.htm|4168
+Support/EA Help/whgdata/whlstt8.htm|4909
+Support/EA Help/whgdata/whlstt9.htm|4400
+Support/EA Help/whgdata/whnvf30.htm|367
+Support/EA Help/whgdata/whnvf31.htm|561
+Support/EA Help/whgdata/whnvf32.htm|563
+Support/EA Help/whgdata/whnvf33.htm|576
+Support/EA Help/whgdata/whnvl31.htm|3655
+Support/EA Help/whgdata/whnvl32.htm|4109
+Support/EA Help/whgdata/whnvl33.htm|1720
+Support/EA Help/whgdata/whnvp30.htm|562
+Support/EA Help/whgdata/whnvp31.htm|558
+Support/EA Help/whgdata/whnvp32.htm|560
+Support/EA Help/whgdata/whnvp33.htm|564
+Support/EA Help/whgdata/whnvt30.htm|2008
+Support/EA Help/whgdata/whnvt31.htm|2023
+Support/EA Help/whgdata/whnvt32.htm|2064
+Support/EA Help/whgdata/whnvt33.htm|2075
+Support/EA Help/whdata/whftdata.js|458
+Support/EA Help/whdata/whftdata0.htm|4164
+Support/EA Help/whdata/whfts.htm|359
+Support/EA Help/whdata/whfts.js|911
+Support/EA Help/whdata/whfwdata.js|667
+Support/EA Help/whdata/whfwdata0.htm|23128
+Support/EA Help/whdata/whgdata.js|411
+Support/EA Help/whdata/whglo.htm|296
+Support/EA Help/whdata/whglo.js|689
+Support/EA Help/whdata/whidata.js|1751
+Support/EA Help/whdata/whidata0.htm|17904
+Support/EA Help/whdata/whidx.htm|345
+Support/EA Help/whdata/whidx.js|689
+Support/EA Help/whdata/whtdata.js|1304
+Support/EA Help/whdata/whtdata0.htm|4838
+Support/EA Help/whdata/whtoc.htm|324
+Support/EA Help/whdata/whtoc.js|586
+Support/EA Help/images/check.jpg|1531
+Support/EA Help/images/gameplay.jpg|1820
+Support/EA Help/images/go.jpg|1457
+Support/EA Help/images/install.jpg|2494
+Support/EA Help/images/online.jpg|1920
+Support/EA Help/images/startomg.jpg|2137
+Support/EA Help/images/tip.jpg|1886
+Support/EA Help/Starting_the_Game/STRTG_Errors.htm|7068
+Support/EA Help/Starting_the_Game/STRTG_Starting_the_Game.htm|7869
+Support/EA Help/Starting_the_Game/Lockups/STRTG_Blank_Screen_Lockup.htm|7816
+Support/EA Help/Starting_the_Game/Lockups/STRTG_CP_Lockup.htm|7907
+Support/EA Help/Starting_the_Game/Lockups/STRTG_Lockups.htm|8063
+Support/EA Help/Starting_the_Game/Lockups/STRTG_Repeating_Sound.htm|5156
+Support/EA Help/Starting_the_Game/Crashes/STRTG_CP_Crash.htm|7931
+Support/EA Help/Starting_the_Game/Crashes/STRTG_Crash_After_Full_Screen.htm|7203
+Support/EA Help/Starting_the_Game/Crashes/STRTG_Crashing_Back_To_Desktop.htm|7540
+Support/EA Help/Standard_Items/Check_Minimum_Requirements.htm|8104
+Support/EA Help/Standard_Items/Disk_Cleanup_and_Defrag.htm|8091
+Support/EA Help/Standard_Items/STND_Change_Screen_Resolution.htm|6874
+Support/EA Help/Standard_Items/STND_Changing_Drive_Letters.htm|6048
+Support/EA Help/Standard_Items/STND_Close_Background_Tasks.htm|8208
+Support/EA Help/Standard_Items/STND_Empty_Temporary_Internet_Files.htm|8141
+Support/EA Help/Standard_Items/STND_Lower_Sound_Acceleration.htm|6456
+Support/EA Help/Standard_Items/STND_Update_Drivers.htm|9122
+Support/EA Help/Standard_Items/STND_Virtual_Memory.htm|8645
+Support/EA Help/Playing_the_Game/PLYG_Audio_Issues.htm|11223
+Support/EA Help/Playing_the_Game/PLYG_Controller_Does_Not_Work.htm|6032
+Support/EA Help/Playing_the_Game/PLYG_Crashing.htm|7700
+Support/EA Help/Playing_the_Game/PLYG_Errors_While_Playing.htm|8313
+Support/EA Help/Playing_the_Game/PLYG_Issues_While_Playing.htm|8388
+Support/EA Help/Playing_the_Game/PLYG_Poor_Performance.htm|6244
+Support/EA Help/Playing_the_Game/PLYG_Video_Issues.htm|10784
+Support/EA Help/Playing_the_Game/Lockups/PLYG_Frozen_On_Screen.htm|7310
+Support/EA Help/Playing_the_Game/Lockups/PLYG_Lockups.htm|7722
+Support/EA Help/Playing_the_Game/Lockups/PLYG_Not_Responding_To_Input.htm|7637
+Support/EA Help/Playing_the_Game/Lockups/PLYG_Repeating_Sound.htm|9078
+Support/EA Help/Online/ONLN_Can_t_See_LAN_Game.htm|11642
+Support/EA Help/Online/ONLN_Connection_Issues.htm|12708
+Support/EA Help/Online/ONLN_Online_Troubles.htm|6974
+Support/EA Help/Online/ONLN_Poor_Performance.htm|8003
+Support/EA Help/Install/INST_Installation_Troubleshooting.htm|8700
+Support/EA Help/Install/INST_Pre-Install_Preparation.htm|4075
+Support/EA Help/Install/Requirements_Issues/INST_Minimum_Requirements_.htm|8070
+Support/EA Help/Install/Requirements_Issues/INST_Out_Of_Disk_Space.htm|9490
+Support/EA Help/Install/Requirements_Issues/Requirements_Issues.htm|7926
+Support/EA Help/Install/Media_Issues/INST_Can_t_Read_A_File.htm|10450
+Support/EA Help/Install/Media_Issues/INST_Insert_CD_Error.htm|8663
+Support/EA Help/Install/Media_Issues/INST_Media_Issues.htm|7110
+Support/EA Help/Install/Media_Issues/INST_Selecting_a_Hard_Drive.htm|8632
+Support/EA Help/Install/Issues_After_Install/INST_Issues_After_Install.htm|6520
+Support/EA Help/Install/Issues_After_Install/INST_Windows_Looks_Different.htm|8845
+Support/EA Help/DirectX/DX_Check_Direct3D.htm|6528
+Support/EA Help/DirectX/DX_Check_for_Signed_Drivers.htm|6821
+Support/EA Help/DirectX/DX_DirectX_Install_Issues.htm|8383
+Support/EA Help/DirectX/DX_DirectX_Requirements.htm|7500
+Support/EA Help/DirectX/DX_DirectX_Troubleshooting.htm|10641
+AutoRun/AutoRun.bmp|221816
+AutoRun/autorun.cfg|1099
+AutoRun/es_AutoRun.bmp|221816

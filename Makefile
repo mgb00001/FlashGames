@@ -48,18 +48,19 @@ doctor: dev  ## Run the health check against this machine
 	$(BIN)/flashgames doctor
 
 .PHONY: build-deb
-build-deb:  ## Build the .deb (needs dpkg-buildpackage)
-	dpkg-buildpackage -us -uc -b
-
-.PHONY: build-appimage
-build-appimage:  ## Build the portable AppImage
-	packaging/appimage/build.sh
+build-deb:  ## Build the .deb (needs debhelper and dh-python)
+	packaging/build-deb.sh
 
 .PHONY: usb-kit
-usb-kit:  ## Assemble the USB kit (AppImage + offline package cache)
-	packaging/usb-kit/build.sh
+usb-kit: ## Assemble the USB kit (.deb + launcher; add OFFLINE=1 for the apt cache)
+	packaging/usb-kit/build.sh $(if $(OFFLINE),--offline,)
+
+.PHONY: gui
+gui: dev  ## Run the app
+	$(BIN)/flashgames-gui
 
 .PHONY: clean
 clean:  ## Remove build and cache artefacts
 	rm -rf build dist src/*.egg-info .mypy_cache .ruff_cache .pytest_cache
+	rm -f debian
 	find . -name __pycache__ -type d -prune -exec rm -rf {} +

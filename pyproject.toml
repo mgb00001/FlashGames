@@ -41,6 +41,10 @@ dev = [
 
 [project.scripts]
 flashgames = "flashgames.cli:main"
+# The privileged half of setup. The .deb also installs it to
+# /usr/libexec/flashgames-helper, which is the path the polkit action authorises.
+flashgames-helper = "flashgames.provision.helper:main"
+flashgames-gui = "flashgames.app:main"
 
 [project.urls]
 Homepage = "https://github.com/mgb00001/FlashGames"
@@ -97,6 +101,15 @@ warn_unreachable = true
 module = ["gi.*"]
 ignore_missing_imports = true
 follow_imports = "skip"
+
+# Because gi resolves to Any, every GTK base class is Any, and strict mode's
+# disallow_subclassing_any rejects `class MainWindow(Adw.ApplicationWindow)` —
+# which is the only way to write a GTK app. The concession is scoped to the two
+# modules that touch GTK; everything else stays fully strict. See DECISIONS.md §9.
+[[tool.mypy.overrides]]
+module = ["flashgames.ui.*", "flashgames.app"]
+disallow_subclassing_any = false
+warn_return_any = false
 
 [tool.pytest.ini_options]
 testpaths = ["tests"]

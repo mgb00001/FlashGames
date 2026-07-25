@@ -1,0 +1,5 @@
+#!/bin/sh
+# Privileged entry point, invoked only through pkexec by the polkit action
+# org.flashgames.provision. It re-validates every plan it is given; see
+# src/flashgames/provision/actions.py.
+exec /usr/bin/python3 -m flashgames.provision.helper "$@"

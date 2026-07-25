@@ -61,10 +61,16 @@
       "name": "The Sims 2: University",
       "year": 2005,
       "publisher": "Electronic Arts",
-      "verified": false,
+      "verified": true,
       "requires_base": "the-sims-2",
-      "match": {},
-      "drm": { "scheme": "safedisc", "version": null, "confirmed": false },
+      "match": {
+        "fingerprints": [
+          "fg1:2f20d369bc5e973ef9f91a9a6bb7b27ff255c22348e2388e459ffa22ac0d4503"
+        ],
+        "volume_labels": ["Sims2EP1_1"],
+        "files": ["TSBin/Sims2EP1.exe"]
+      },
+      "drm": { "scheme": "safedisc", "version": null, "confirmed": true },
       "wine": {
         "windows_version": "xp",
         "arch": "win32",
@@ -73,7 +79,7 @@
         "verdict": "untested"
       },
       "patches": [],
-      "notes": "An expansion pack: it must be installed into the same Wine prefix as The Sims 2, after the base game. Installing it into its own prefix will fail because there is nothing for it to extend."
+      "notes": "A two-disc set; only disc 1 has been scanned so far, so FlashGames will not recognise disc 2 yet. The Sims 2 itself must be installed before this one."
     },
     {
       "id": "the-sims-2-fastlane-stuff",

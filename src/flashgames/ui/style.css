@@ -1,0 +1,86 @@
+/* FlashGames — a light touch over the Adwaita defaults.
+ *
+ * Colours come from libadwaita's named palette so the app follows the system
+ * light/dark preference and the user's accent colour rather than fighting them.
+ * Contrast targets 4.5:1 against its background (plan section 8).
+ */
+
+.verdict-card {
+  padding: 18px;
+  border-radius: 12px;
+  border: 1px solid alpha(currentColor, 0.12);
+}
+
+.verdict-green  { background: alpha(@success_color, 0.14); }
+.verdict-amber  { background: alpha(@warning_color, 0.14); }
+.verdict-red    { background: alpha(@error_color, 0.14); }
+.verdict-unknown{ background: alpha(currentColor, 0.06); }
+
+.verdict-headline {
+  font-size: 1.35em;
+  font-weight: 700;
+}
+
+.badge {
+  padding: 2px 10px;
+  border-radius: 999px;
+  font-size: 0.85em;
+  font-weight: 700;
+}
+
+.badge-pass    { background: alpha(@success_color, 0.22); }
+.badge-warn    { background: alpha(@warning_color, 0.22); }
+.badge-fail    { background: alpha(@error_color, 0.22); }
+.badge-unknown { background: alpha(currentColor, 0.10); }
+
+/* The Shelf ------------------------------------------------------------- */
+
+.game-tile {
+  padding: 12px;
+  border-radius: 12px;
+  background: alpha(currentColor, 0.05);
+}
+
+.game-tile:hover,
+.game-tile:focus-within {
+  background: alpha(currentColor, 0.10);
+}
+
+.game-title {
+  font-weight: 700;
+}
+
+.cover-placeholder {
+  border-radius: 8px;
+  background: alpha(currentColor, 0.08);
+  min-width: 128px;
+  min-height: 160px;
+}
+
+/* The pulse that runs when the disc in the drive matches a tile. Respecting
+ * prefers-reduced-motion is a hard requirement (plan section 8), and GTK maps
+ * that preference onto gtk-enable-animations, which disables the animation
+ * wholesale — so the highlight below degrades to a plain static background
+ * rather than vanishing, and the toast still tells the user what happened. */
+@keyframes flashgames-pulse {
+  0%   { background: alpha(@accent_bg_color, 0.10); }
+  50%  { background: alpha(@accent_bg_color, 0.34); }
+  100% { background: alpha(@accent_bg_color, 0.10); }
+}
+
+.disc-inserted {
+  background: alpha(@accent_bg_color, 0.20);
+  animation: flashgames-pulse 1.2s ease-in-out 2;
+}
+
+/* Expert mode ------------------------------------------------------------ */
+
+.expert-output {
+  font-family: monospace;
+  font-size: 0.85em;
+  padding: 8px;
+  border-radius: 8px;
+  background: alpha(currentColor, 0.06);
+}
+
+.dim { opacity: 0.7; }

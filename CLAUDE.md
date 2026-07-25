@@ -4,11 +4,11 @@ Read this first, then [`docs/IMPLEMENTATION_PLAN.md`](docs/IMPLEMENTATION_PLAN.m
 (the build brief — section 0 has the current state) and
 [`docs/DECISIONS.md`](docs/DECISIONS.md) (deliberate departures from the brief).
 
-**Everything so far was built on a Windows machine with no Linux available.** The
-headless core is therefore complete and fully tested, but *nothing has ever run
-against a real disc, a real Wine prefix, or a real optical drive*. That is what this
-machine is for. Treat every verdict the code currently produces as unvalidated until
-a real disc confirms it.
+**The build is now on the reference Ubuntu machine and every layer is written.** The
+suite is green at 371 tests; M1 and M2 are validated on this hardware, and the Disc
+Doctor has been confirmed against one real disc (Sims 2: University — SafeDisc, 99%).
+Six discs remain uncaptured and no game has launched yet. `docs/IMPLEMENTATION_PLAN.md`
+section 0 has the full state table and an explicit list of what is still unvalidated.
 
 ## First session on Ubuntu: bring-up
 
@@ -50,22 +50,29 @@ before writing anything new.
 
 ## What to do next, in order
 
-1. **Verify M1 for real.** `make doctor` on this machine. Every check should report
-   truthfully: the drive's actual write capability from `/proc/sys/dev/cdrom/info`,
-   real OpenGL from `glxinfo -B`, real free space. Any check that lies or crashes is
-   the first bug to fix. `flashgames doctor --json` is the support-bundle format.
-2. **Capture the seven real discs.** For each disc on the shelf:
-   `flashgames scan /media/$USER/<LABEL> --device /dev/sr0 --json > /tmp/<slug>.json`,
-   then copy the `fingerprint` and `volume_label` into that title's `match` block in
-   `src/flashgames/titledb/data/titles.json`, correct the `drm` block to whatever was
-   actually detected, set `"drm": {"confirmed": true}`, and flip `"verified": true`.
-   This is cheap, it is pure data, and it is what turns the database from a guess into
-   something useful. Do it before writing new features.
-3. **Then follow the plan's milestones**: M2 (polkit provisioning helper), M4 (prefixes
-   and the Shelf), M5 (imaging), M6 (packaging). A defensible detour: spike M4 on
-   *Jazz Jackrabbit 2* alone — 1998, no protection product, 640x480, no 3D — to get one
-   game actually launching early. It is the most likely of the seven to work first
-   time, and a working game validates the prefix/dosdevices path end to end.
+1. **Capture the remaining six discs.** One command each, no editing by hand:
+   ```bash
+   flashgames scan /media/$USER/<LABEL> --device /dev/sr0 --learn \
+     --into src/flashgames/titledb/data/titles.json
+   ```
+   Add `--title-id <id>` when the disc isn't recognised yet (`flashgames titles`
+   lists the ids). Then add its listing as a case in `tests/test_real_discs.py`, the
+   way `sims2-university-disc1.listing` is. Pure data, and it turns the database from
+   an educated guess into ground truth.
+2. **Get one game actually launching.** *Jazz Jackrabbit 2* is the spike: 1998, no
+   protection product, 640x480, no 3D. `flashgames install` builds the prefix, maps
+   the disc as a real CD-ROM and runs the installer; `flashgames play <slug>` starts
+   it. This is the first genuinely motivating milestone and the only part of M4 no
+   test can stand in for.
+3. **Exercise the Disc Vault.** `flashgames rip` on a disc worth copying, then burn
+   it back — this drive *can* write, which the plan's risk table assumed it might
+   not. Burning is manual QA by design.
+4. **Build the `.deb` locally** once `debhelper` and `dh-python` are installed
+   (`make build-deb`). CI already builds, installs and runs it on every push, so this
+   is about the USB-kit path rather than the package itself.
+5. **A clean 24.04 VM.** M2 has only run against a machine that already had Wine, so
+   the from-nothing provisioning path is still untested. This is the last real gap in
+   M2's definition of done.
 
 The Sims discs carry SafeDisc and SecuROM. Do not expect them to run. Confirming that
 the Disc Doctor calls them RED *and explains why in plain English* is a successful
@@ -116,6 +123,13 @@ supported, first-class feature and is not the same thing.
 | `src/flashgames/data/rules.toml` | tunable verdict thresholds |
 | `tests/conftest.py` | `FixtureHost` and `write_pe` (builds real PE files) |
 | `tests/discs.py` | fake disc trees, one builder per protection scheme |
+| `src/flashgames/provision/` | Feature 2a — the whitelist, the plan, the pkexec helper |
+| `src/flashgames/prefix/` | Wine prefixes, the Windows-version table, the `d::` mapping |
+| `src/flashgames/library/` | the catalogue, generated launchers, the disc watcher |
+| `src/flashgames/imaging/` | Feature 4 — ddrescue, burning, loop mounts |
+| `src/flashgames/ui/` | GTK4 pages and widgets; nothing else may import `gi` |
+| `packaging/` | `debian/`, the USB kit, and why there is no AppImage |
+| `tests/test_real_discs.py` | regressions pinned to discs that have been in the drive |
 
 ```bash
 make check       # everything CI runs
@@ -124,8 +138,8 @@ make test        # pytest only
 ```
 
 Style: line length 88, `ruff` with the config in `pyproject.toml`, `mypy --strict`
-over `src` and `tests`. Not yet written and expected: `provision/`, `prefix/`,
-`library/`, `imaging/`, `ui/`, `packaging/` — the plan specifies all of them.
+over `src` and `tests` — relaxed only for `flashgames.ui.*` and `flashgames.app`,
+where GTK's untyped bindings make strict subclassing impossible (DECISIONS §9).
 
 Tests never need a real disc: `pytest.mark.wine`, `pytest.mark.linux` and
 `pytest.mark.optical` exist for tests that do, and CI skips them. The `fg1:`

@@ -26,3 +26,7 @@ SHA256SUMS
 
 # machine-local Claude Code permissions; CLAUDE.md is shared, this is not
 .claude/settings.local.json
+
+# Local dev tooling installed with `pip install --target` when python3-venv is
+# unavailable. Not part of the project; use `make dev` where you can.
+.devtools/

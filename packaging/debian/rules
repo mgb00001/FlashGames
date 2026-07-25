@@ -1,0 +1,19 @@
+#!/usr/bin/make -f
+# The helper is installed to /usr/libexec, which is the path the polkit action
+# authorises; it must be root-owned and 0755 or pkexec refuses to run it.
+
+export PYBUILD_NAME=flashgames
+export DEB_BUILD_MAINT_OPTIONS = hardening=+all
+
+%:
+	dh $@ --with python3 --buildsystem=pybuild
+
+override_dh_auto_test:
+	# The suite needs a display for the UI smoke tests; skip them at package
+	# build time. CI runs the full suite under xvfb.
+	:
+
+override_dh_install:
+	dh_install
+	install -D -m 0755 debian/helper-wrapper \
+	    debian/flashgames/usr/libexec/flashgames-helper

@@ -88,10 +88,25 @@ def test_every_addon_names_a_base_game_that_exists() -> None:
             assert database.base_of(title) is not None, title.id
 
 
-def test_no_bundled_entry_claims_to_be_verified_yet() -> None:
-    # Nothing has been confirmed against a real disc, and the database must say so
-    # rather than implying settings are known-good.
-    assert all(not t.verified for t in load_bundled().titles)
+def test_verified_entries_are_backed_by_a_real_disc() -> None:
+    # `verified` means a physical disc has been in a drive and its identity recorded.
+    # The flag is only allowed to be true where that evidence is present, so the
+    # database can never imply a guess was confirmed.
+    for title in load_bundled().titles:
+        if title.verified:
+            assert title.fingerprints, (
+                f"{title.id} claims to be verified but records no fingerprint"
+            )
+
+
+def test_unverified_entries_do_not_claim_confirmed_drm() -> None:
+    # The converse: a scheme inferred from the publisher and era must stay marked
+    # unconfirmed until a real disc has shown it.
+    for title in load_bundled().titles:
+        if not title.verified:
+            assert not title.drm_confirmed, (
+                f"{title.id} confirms its DRM but has never been scanned"
+            )
 
 
 def test_bundled_titles_carry_useful_notes() -> None:

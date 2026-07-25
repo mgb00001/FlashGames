@@ -1,0 +1,14 @@
+[Desktop Entry]
+Type=Application
+Name=FlashGames
+GenericName=Classic PC Game Player
+Comment=Play your classic Windows CD-ROM games on Linux
+Exec=flashgames-gui %f
+Icon=org.flashgames.App
+Terminal=false
+Categories=Game;Emulator;
+Keywords=wine;cdrom;retro;games;disc;
+StartupNotify=true
+StartupWMClass=flashgames
+MimeType=application/x-cd-image;
+X-GNOME-UsesNotifications=true

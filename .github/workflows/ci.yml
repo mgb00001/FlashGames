@@ -23,6 +23,14 @@ jobs:
           cache: pip
           cache-dependency-path: pyproject.toml
 
+      # PyGObject comes from apt, never from pip (see CLAUDE.md). The UI smoke
+      # tests import gi, so the runner needs the distro bindings and a display.
+      - name: Install GTK bindings and xvfb
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq \
+            xvfb python3-gi python3-gi-cairo gir1.2-gtk-4.0 gir1.2-adw-1
+
       - name: Install
         run: |
           python -m pip install --upgrade pip
@@ -37,16 +45,23 @@ jobs:
       - name: Mypy
         run: mypy
 
-      # xvfb is not needed yet — there is no GTK code — but the UI smoke tests in
-      # plan section 10 will need it, so the display is here from the start.
-      - name: Install xvfb
-        run: sudo apt-get update -qq && sudo apt-get install -y -qq xvfb
-
+      # G_DEBUG=fatal-criticals turns a GTK critical into an abort, which is how
+      # the UI smoke tests catch widget misuse (see tests/test_ui.py).
       - name: Pytest
         run: xvfb-run -a python -m pytest -q
+        env:
+          G_DEBUG: fatal-criticals
 
       - name: Health check on the runner
         run: flashgames doctor --json
+
+      # The helper must refuse anything outside its whitelist even when handed a
+      # hostile plan. Cheap to assert here as well as in the suite.
+      - name: Helper refuses a plan it should not run
+        run: |
+          echo '{"steps":[{"id":"x","action":"apt_install","packages":["nodejs"]}]}' \
+            | python -m flashgames.provision.helper --plan - --dry-run \
+            && { echo "helper accepted a bad plan"; exit 1; } || echo "refused, good"
 
   deb:
     name: Build the .deb
@@ -54,22 +69,39 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - uses: actions/setup-python@v5
-        with:
-          python-version: "3.12"
-
       - name: Install build tooling
         run: |
-          python -m pip install --upgrade pip build
           sudo apt-get update -qq
-          sudo apt-get install -y -qq devscripts debhelper dh-python python3-all
+          sudo apt-get install -y -qq \
+            devscripts debhelper dh-python python3-all python3-setuptools \
+            python3-jsonschema lintian
 
-      # A wheel build is the smoke test until packaging/debian/ lands (plan 7.3).
-      - name: Build the wheel and sdist
-        run: python -m build
+      - name: Build
+        run: packaging/build-deb.sh
+
+      - name: Inspect the package
+        run: |
+          set -x
+          dpkg-deb --info dist/flashgames_*_all.deb
+          dpkg-deb --contents dist/flashgames_*_all.deb
+          # The polkit action and the helper must both be in the package, at the
+          # exact paths the action authorises.
+          dpkg-deb --contents dist/flashgames_*_all.deb \
+            | grep -q 'usr/share/polkit-1/actions/org.flashgames.helper.policy'
+          dpkg-deb --contents dist/flashgames_*_all.deb \
+            | grep -q 'usr/libexec/flashgames-helper'
+
+      - name: Lintian
+        run: lintian --no-tag-display-limit dist/flashgames_*_all.deb || true
+
+      - name: Install it, then check it runs
+        run: |
+          sudo apt-get install -y -qq ./dist/flashgames_*_all.deb
+          flashgames --version
+          test -x /usr/libexec/flashgames-helper
 
       - uses: actions/upload-artifact@v4
         with:
-          name: dist
-          path: dist/
+          name: deb
+          path: dist/*.deb
           if-no-files-found: error

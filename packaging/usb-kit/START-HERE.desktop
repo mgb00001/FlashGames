@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Install FlashGames
+Comment=Set up FlashGames on this computer
+Exec=bash "%k/../START-HERE.sh"
+Icon=media-optical
+Terminal=true
+Categories=Game;

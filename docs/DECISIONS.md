@@ -119,3 +119,98 @@ explicit code:
   tracebacks to stderr through the console handler. `ConsoleFormatter` strips
   exception text from console records only; the log file keeps the whole thing, and
   `--verbose` puts it back on screen. Plan section 8: "Never show a stack trace."
+
+## 8. `ui/widgets.py` is one module, not a `widgets/` directory
+
+**Plan:** section 2's layout lists `ui/widgets/` alongside `ui/pages/`.
+
+**Built:** `ui/pages/` is a package with one module per screen, as specified.
+`ui/widgets.py` is a single module holding `VerdictCard`, `StepRow`, `ProgressCard`
+and `GameTile`.
+
+**Why:** four widgets, about 250 lines, always imported together. Splitting them
+across four files of sixty lines each would add navigation cost and no separation.
+`pages/` genuinely benefits from being a package — the screens are independent and
+each is substantial — so the asymmetry is deliberate rather than laziness.
+
+## 9. `mypy --strict` is relaxed for the two modules that touch GTK
+
+**Plan:** section 10 and the existing `pyproject.toml` run `mypy --strict` over all
+of `src` and `tests`.
+
+**Built:** an override sets `disallow_subclassing_any = false` and
+`warn_return_any = false` for `flashgames.ui.*` and `flashgames.app`. Everything
+else remains fully strict, and both modules keep their annotations.
+
+**Why:** `gi` is a distro-provided C extension whose typelibs mypy cannot follow, so
+`pyproject.toml` already resolves it with `follow_imports = "skip"`. That makes every
+GTK class `Any`, and strict mode's `disallow_subclassing_any` then rejects
+`class MainWindow(Adw.ApplicationWindow)` — which is the only way to write a GTK
+application. The alternative was `# type: ignore` on every class statement and every
+callback, which suppresses more real errors than the scoped override does. The
+concession is bounded to the layer that cannot avoid it.
+
+## 10. No AppImage: the USB kit carries the `.deb`
+
+**Plan:** section 7.1 lists an AppImage as a release artefact and the USB payload.
+Section 12 calls GTK4/libadwaita AppImage packaging the highest-risk item in the
+build, says to decide early, and timeboxes it to two days. Section 7.3 documents the
+fallback.
+
+**Built:** the fallback. `packaging/usb-kit/build.sh` assembles a kit containing the
+`.deb`, and `START-HERE.sh` installs it with `apt install ./flashgames.deb`. No
+AppImage is produced. `packaging/appimage/README.md` records what building one would
+involve so the decision can be revisited cheaply.
+
+**Why:** beyond the bundling risk the plan already describes, there is an argument
+that settles it. The AppImage's advantage is not needing an install step — but
+FlashGames has to install system packages during provisioning regardless, so the
+portable build removes no install step at all. Worse, it makes the one prompt that
+matters *less* trustworthy: an AppImage must extract the helper to a temporary
+directory and invoke it through `pkexec`, producing the "unknown application is
+asking for permission" wording that section 12 itself flags as a reason users
+abandon setup. The `.deb` route ships the helper at the exact path the polkit action
+authorises, so the prompt names FlashGames properly.
+
+## 11. `scan --learn` writes match keys, and `verified` gained a test-enforced meaning
+
+**Plan:** section 13 step 2 describes capturing each disc by hand and suggests a
+`--learn` flag "worth building as you go".
+
+**Built:** `flashgames scan --learn [--title-id ID] [--into FILE]`, backed by
+`titledb/learn.py`. It writes the fingerprint, volume label and one identifying file
+into the user overlay, or into the bundled database with `--into`. It validates
+against the JSON Schema before replacing anything and writes atomically.
+
+The identifying file is chosen as the largest real executable rather than the first
+candidate: on the first real disc that rule was the difference between recording
+`TSBin/Sims2EP1.exe` (the game, stable across pressings) and `TSBin/TS2UPD.exe` (an
+updater, which is not).
+
+`--learn` deliberately never sets `verified` or invents a patch entry. It records
+facts about the disc; judgement about whether the Wine settings are right stays with
+a person. Two tests now enforce what the flag means: a `verified` title must carry a
+fingerprint, and an unverified one may not claim `drm.confirmed`.
+
+## 12. Dry-run treats the filesystem as empty
+
+**Plan:** section 10 asks that the helper's `--dry-run` log its command sequence so a
+test can assert it.
+
+**Built:** in dry-run, `Context.exists()` returns False and `Context.read_file()`
+returns None for every path, so a dry run always reports the full sequence of work as
+if on a clean machine.
+
+**Why:** the steps are idempotent, which means they inspect the machine and skip what
+is already done. That is right in a real run and wrong in a dry run: the command
+sequence a test asserts would otherwise depend on whatever apt sources the developer
+happened to have configured. This was not theoretical — the reference machine already
+had the WineHQ key installed, and the first version of these tests passed or failed
+depending on it. Making dry-run deterministic also makes `--dry-run` answer the
+question a user actually has, which is "what would this do", not "what would this do
+given everything already on my machine".
+
+The same work found a real bug worth recording: `read_file()` decoded as UTF-8, and
+`/etc/apt/keyrings/winehq-archive.key` is binary, so merely *checking* whether the
+key was installed crashed the helper on any machine that already had it. Presence is
+now judged by size.

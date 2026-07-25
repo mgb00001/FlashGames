@@ -1,0 +1,6 @@
+flashgames (0.1.0-1) noble; urgency=medium
+
+  * Initial release: health check, provisioning helper, Disc Doctor, game
+    shelf, Wine prefix management and the Disc Vault.
+
+ -- FlashGames contributors <noreply@github.com>  Sat, 25 Jul 2026 12:00:00 +1200

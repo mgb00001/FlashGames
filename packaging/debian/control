@@ -1,0 +1,41 @@
+Source: flashgames
+Section: games
+Priority: optional
+Maintainer: FlashGames contributors <noreply@github.com>
+Build-Depends: debhelper-compat (= 13),
+               dh-python,
+               python3-all (>= 3.12),
+               python3-setuptools,
+               python3-jsonschema
+Standards-Version: 4.6.2
+Homepage: https://github.com/mgb00001/FlashGames
+Rules-Requires-Root: no
+
+Package: flashgames
+Architecture: all
+Depends: ${python3:Depends},
+         ${misc:Depends},
+         python3 (>= 3.12),
+         python3-gi,
+         python3-gi-cairo,
+         gir1.2-gtk-4.0,
+         gir1.2-adw-1,
+         python3-jsonschema,
+         udisks2,
+         policykit-1 | polkitd
+Recommends: wine,
+            winetricks,
+            gddrescue,
+            xorriso,
+            mesa-utils,
+            cabextract
+Suggests: lutris, wodim, dvd+rw-tools, cdrdao
+Description: Play your classic Windows CD-ROM games on Linux
+ FlashGames identifies what is on a game disc, explains in plain English whether
+ it will run under Wine, sets up an isolated Wine prefix for it, and adds it to
+ your applications menu.
+ .
+ It detects the copy-protection schemes used by discs of the CD-ROM era
+ (SafeDisc, SecuROM, StarForce and others) and says clearly when a disc cannot
+ work, rather than wasting your afternoon. It contains no code that defeats a
+ protection scheme.

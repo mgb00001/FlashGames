@@ -1,0 +1,78 @@
+name: Release
+
+on:
+  push:
+    tags: ["v*"]
+  workflow_dispatch:
+    inputs:
+      offline_kit:
+        description: "Include the offline apt cache in the USB kit (adds ~2 GB)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+jobs:
+  release:
+    name: Build and publish
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Install build tooling
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq \
+            devscripts debhelper dh-python python3-all python3-setuptools \
+            python3-jsonschema dpkg-dev
+
+      - name: Build the .deb
+        run: packaging/build-deb.sh
+
+      # Plan section 12 timeboxed the AppImage and section 7.3 documents the
+      # fallback that was taken: the .deb travels on the USB stick and
+      # START-HERE.sh installs it. See DECISIONS.md section 10.
+      - name: Assemble the USB kit
+        run: |
+          if [ "${{ inputs.offline_kit }}" = "true" ]; then
+            packaging/usb-kit/build.sh --offline
+          else
+            packaging/usb-kit/build.sh
+          fi
+
+      - name: Pack the kit
+        run: |
+          VERSION="${GITHUB_REF_NAME#v}"
+          tar -czf "dist/flashgames-usb-kit-${VERSION}.tar.gz" -C dist FLASHGAMES
+          cd dist
+          sha256sum flashgames_*_all.deb flashgames-usb-kit-*.tar.gz > SHA256SUMS
+          cat SHA256SUMS
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: release-artifacts
+          path: |
+            dist/*.deb
+            dist/*.tar.gz
+            dist/SHA256SUMS
+
+      - name: Publish the GitHub Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            dist/*.deb
+            dist/*.tar.gz
+            dist/SHA256SUMS
+          generate_release_notes: true
+          body: |
+            Install on Ubuntu 22.04 or newer:
+
+                sudo apt install ./flashgames_*_all.deb
+
+            Or copy the `FLASHGAMES` folder from the USB kit onto an
+            exFAT-formatted stick and double-click `START-HERE.sh` on the
+            target machine.
+
+            Verify what you downloaded with `sha256sum -c SHA256SUMS`.
